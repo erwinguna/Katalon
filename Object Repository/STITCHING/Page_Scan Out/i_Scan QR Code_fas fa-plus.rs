@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Scan QR Code_fas fa-plus</name>
+   <tag></tag>
+   <elementGuidId>ae70c254-2659-4dd8-8764-5db492196a33</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.fas.fa-plus</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[2]/div/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>86522d6d-d036-4dce-944a-9b56bd02e7e5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fas fa-plus</value>
+      <webElementGuid>70892ac2-ca0c-4210-b640-a06a11e6da1d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__className_36bd41 sidebar-mini sidebar-collapse layout-fixed&quot;]/div[@class=&quot;wrapper&quot;]/div[@class=&quot;content-wrapper&quot;]/section[@class=&quot;content&quot;]/div[@class=&quot;container-fluid&quot;]/div[@class=&quot;card card-secondary card-outline profile-card&quot;]/div[@class=&quot;card-body&quot;]/div[1]/div[@class=&quot;row mb-3&quot;]/div[@class=&quot;offset-4 col-4 text-center focus-grey&quot;]/div[@class=&quot;input-group mt-3&quot;]/div[@class=&quot;input-group-append ml-1&quot;]/div[@class=&quot;input-group-text&quot;]/i[@class=&quot;fas fa-plus&quot;]</value>
+      <webElementGuid>7f5d86d5-a1af-459d-9712-adef6a551cf8</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/i</value>
+      <webElementGuid>1ce613f3-b8fb-4b1a-9de3-5ac684ca1c3d</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

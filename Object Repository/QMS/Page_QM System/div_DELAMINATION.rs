@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_DELAMINATION</name>
+   <tag></tag>
+   <elementGuidId>ad27de38-af84-4b90-84b5-a14970396459</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='JUMP/BROKEN/LOOSE STITCH'])[1]/following::div[1]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@class = 'MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault relative w-full min-h-[52px] rounded-xl text-sm font-semibold cursor-pointer will-change-transform transition-[transform,box-shadow] duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.025] hover:-translate-y-px hover:shadow-md active:scale-[0.97] mui-f92tsa' and (text() = 'DELAMINATION' or . = 'DELAMINATION')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>02e07909-60e7-4815-a647-9f7a5692703a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault relative w-full min-h-[52px] rounded-xl text-sm font-semibold cursor-pointer will-change-transform transition-[transform,box-shadow] duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.025] hover:-translate-y-px hover:shadow-md active:scale-[0.97] mui-f92tsa</value>
+      <webElementGuid>41b5eee1-2c8c-4f97-8563-57d87c8c2b86</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>79980a22-dc4c-47a6-833b-f83326ac0868</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>116cd141-47a9-47f4-b240-bc9b3f8ef181</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>DELAMINATION</value>
+      <webElementGuid>bcd93d6a-d12a-4340-a9c9-06c58295b840</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__variable_188709 __variable_9a8899 antialiased&quot;]/div[@class=&quot;MuiBox-root mui-10tgtjz&quot;]/div[@class=&quot;MuiBox-root mui-1hzht2j&quot;]/main[@class=&quot;MuiBox-root mui-2ero8s&quot;]/div[@class=&quot;MuiBox-root mui-2u1lp9&quot;]/div[@class=&quot;MuiBox-root mui-1n5mt4h&quot;]/div[@class=&quot;MuiBox-root mui-19kzrtu&quot;]/div[@class=&quot;MuiBox-root mui-19idom&quot;]/div[@class=&quot;w-full flex justify-center&quot;]/div[@class=&quot;grid
+  grid-cols-5 w-full gap-6  sm:grid-cols-1 lg:grid-cols-5&quot;]/div[4]/div[@class=&quot;flex flex-col gap-2&quot;]/div[@class=&quot;MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault relative w-full min-h-[52px] rounded-xl text-sm font-semibold cursor-pointer will-change-transform transition-[transform,box-shadow] duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.025] hover:-translate-y-px hover:shadow-md active:scale-[0.97] mui-f92tsa&quot;]</value>
+      <webElementGuid>a8208490-6cce-4b2e-9a6e-c57f9422988f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='JUMP/BROKEN/LOOSE STITCH'])[1]/following::div[1]</value>
+      <webElementGuid>61d595ef-6ed1-47d6-bfc6-54dc6d2f5152</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='BOND GAP MIDSOLE'])[1]/following::div[2]</value>
+      <webElementGuid>e183b1d5-bc0b-41a5-9362-1ee1db697353</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='MATERIAL DAMAGED'])[1]/preceding::div[1]</value>
+      <webElementGuid>4661e4ae-ea5e-43a9-99b0-7742fc55856e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/div[4]</value>
+      <webElementGuid>cbdfc061-660b-49a7-9f10-c6ba127bde21</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'DELAMINATION' or . = 'DELAMINATION')]</value>
+      <webElementGuid>aa207243-b4d2-4e50-9865-85477665ab95</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

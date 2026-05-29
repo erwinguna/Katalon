@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_HAIRY</name>
+   <tag></tag>
+   <elementGuidId>c44d0dfd-10e9-4d1a-8082-b913bf86fd7f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='POOR TRIMMING'])[1]/following::div[1]</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@class = 'MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault relative w-full min-h-[52px] rounded-xl text-sm font-semibold cursor-pointer will-change-transform transition-[transform,box-shadow] duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.025] hover:-translate-y-px hover:shadow-md active:scale-[0.97] mui-1szv5f9' and (text() = 'HAIRY' or . = 'HAIRY')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>4850d42a-3240-4203-99b3-6d75a5a7889c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault relative w-full min-h-[52px] rounded-xl text-sm font-semibold cursor-pointer will-change-transform transition-[transform,box-shadow] duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.025] hover:-translate-y-px hover:shadow-md active:scale-[0.97] mui-1szv5f9</value>
+      <webElementGuid>9ee6c1a9-280f-4657-ab0f-4f9403946771</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>c2e33d1a-14fc-4b69-93fc-f6df4867fc24</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>9da4c58e-14eb-4601-afc9-18c3c5b5d220</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>HAIRY</value>
+      <webElementGuid>97b5e16a-e9d8-415e-831f-b676dec0908a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__variable_188709 __variable_9a8899 antialiased&quot;]/div[@class=&quot;MuiBox-root mui-10tgtjz&quot;]/div[@class=&quot;MuiBox-root mui-1hzht2j&quot;]/main[@class=&quot;MuiBox-root mui-2ero8s&quot;]/div[@class=&quot;MuiBox-root mui-2u1lp9&quot;]/div[@class=&quot;MuiBox-root mui-1n5mt4h&quot;]/div[@class=&quot;MuiBox-root mui-19kzrtu&quot;]/div[@class=&quot;MuiBox-root mui-5nfu7&quot;]/div[@class=&quot;w-full flex justify-center&quot;]/div[@class=&quot;grid
+  grid-cols-5 w-full gap-6  sm:grid-cols-1 lg:grid-cols-5&quot;]/div[1]/div[@class=&quot;flex flex-col gap-2&quot;]/div[@class=&quot;MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault relative w-full min-h-[52px] rounded-xl text-sm font-semibold cursor-pointer will-change-transform transition-[transform,box-shadow] duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.025] hover:-translate-y-px hover:shadow-md active:scale-[0.97] mui-1szv5f9&quot;]</value>
+      <webElementGuid>93866950-cfa3-47d1-833f-31b02572b2ae</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='POOR TRIMMING'])[1]/following::div[1]</value>
+      <webElementGuid>80290c7e-0bc9-4540-a16c-bbb7bbc24828</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='THREAD END'])[1]/following::div[2]</value>
+      <webElementGuid>173e2b62-ff13-4fd8-9d1a-2d9f9103bbdd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='STAIN/CONTAMINATION'])[1]/preceding::div[1]</value>
+      <webElementGuid>7e477e4a-5163-4319-ac96-c3dd50578463</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div/div/div/div/div[3]</value>
+      <webElementGuid>05c8e541-1499-439b-94df-590e457c1ced</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'HAIRY' or . = 'HAIRY')]</value>
+      <webElementGuid>91e13633-e333-4c3e-9867-ecf82390412b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

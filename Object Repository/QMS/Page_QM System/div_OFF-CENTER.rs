@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_OFF-CENTER</name>
+   <tag></tag>
+   <elementGuidId>6161f04a-f2f6-4513-911b-4e2c32ce143f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='RAT HOLE'])[1]/following::div[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>ce3d8dc4-8655-437a-9e6c-c4d45cc68f98</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault relative w-full min-h-[52px] rounded-xl text-sm font-semibold cursor-pointer will-change-transform transition-[transform,box-shadow] duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.025] hover:-translate-y-px hover:shadow-md active:scale-[0.97] mui-re53ey</value>
+      <webElementGuid>1c85e0bb-6791-4610-beea-45c1ad7a098b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>da110600-1881-4a0d-a878-fd972b3ec065</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>b1abb2ea-e80a-454b-a9a2-4ef213602657</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>OFF-CENTER</value>
+      <webElementGuid>915f6f60-4ac7-4688-9b83-369d9ea4251e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__variable_188709 __variable_9a8899 antialiased&quot;]/div[@class=&quot;MuiBox-root mui-10tgtjz&quot;]/div[@class=&quot;MuiBox-root mui-1hzht2j&quot;]/main[@class=&quot;MuiBox-root mui-2ero8s&quot;]/div[@class=&quot;MuiBox-root mui-2u1lp9&quot;]/div[@class=&quot;MuiBox-root mui-1n5mt4h&quot;]/div[@class=&quot;MuiBox-root mui-19kzrtu&quot;]/div[@class=&quot;MuiBox-root mui-19idom&quot;]/div[@class=&quot;w-full flex justify-center&quot;]/div[@class=&quot;grid
+  grid-cols-5 w-full gap-6  sm:grid-cols-1 lg:grid-cols-5&quot;]/div[3]/div[@class=&quot;flex flex-col gap-2&quot;]/div[@class=&quot;MuiButtonBase-root MuiChip-root MuiChip-filled MuiChip-sizeMedium MuiChip-colorDefault MuiChip-clickable MuiChip-clickableColorDefault MuiChip-filledDefault relative w-full min-h-[52px] rounded-xl text-sm font-semibold cursor-pointer will-change-transform transition-[transform,box-shadow] duration-400 ease-[cubic-bezier(0.22,1,0.36,1)] hover:scale-[1.025] hover:-translate-y-px hover:shadow-md active:scale-[0.97] mui-re53ey&quot;]</value>
+      <webElementGuid>45fc324d-8b5c-4c55-98fa-9e2b5dcedfd9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='RAT HOLE'])[1]/following::div[1]</value>
+      <webElementGuid>c9ab12d6-0627-4960-aacc-090441502f02</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ALIGNMENT L+R SYMMETRY'])[1]/following::div[2]</value>
+      <webElementGuid>c52adb14-a884-4838-8a06-db41d03c4013</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='ROCKING'])[1]/preceding::div[1]</value>
+      <webElementGuid>745eccf7-2e4c-4489-91dc-bf74ea569035</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/div[4]</value>
+      <webElementGuid>2a763735-0001-49c6-9b17-1cfe760ed3cd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'OFF-CENTER' or . = 'OFF-CENTER')]</value>
+      <webElementGuid>74a06a70-bbee-4506-894d-142d296e5576</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

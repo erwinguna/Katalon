@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_250203SO</name>
+   <tag></tag>
+   <elementGuidId>71a0d081-b9e4-47c1-ba0c-ff1b1f981fd0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[2]/following::li[1]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>45c6c809-c52d-44a5-95e8-724ee67e21f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>cursor-pointer px-3 py-2 text-sm hover:bg-blue-50</value>
+      <webElementGuid>7a03dee2-ba54-49a2-9d9c-9ae0a65558aa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>250203SO</value>
+      <webElementGuid>30f06c6c-e0d2-4b7f-a8aa-e24a313634dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__variable_188709 __variable_9a8899 antialiased&quot;]/div[@class=&quot;MuiBox-root mui-10tgtjz&quot;]/div[@class=&quot;MuiBox-root mui-1hzht2j&quot;]/main[@class=&quot;MuiBox-root mui-2ero8s&quot;]/div[@class=&quot;MuiBox-root mui-2u1lp9&quot;]/div[@class=&quot;MuiBox-root mui-1n5mt4h&quot;]/div[@class=&quot;MuiBox-root mui-19kzrtu&quot;]/div[@class=&quot;MuiBox-root mui-i3pbo&quot;]/div[@class=&quot;MuiBox-root mui-yd8sa2&quot;]/div[@class=&quot;MuiGrid-root MuiGrid-container MuiGrid-direction-xs-row MuiGrid-spacing-xs-2 mui-1klpoq2&quot;]/div[@class=&quot;MuiGrid-root MuiGrid-direction-xs-row MuiGrid-grid-xs-12 MuiGrid-grid-sm-2.4 mui-vk6axb&quot;]/div[@class=&quot;MuiBox-root mui-8atqhb&quot;]/div[@class=&quot;relative w-full&quot;]/ul[@class=&quot;absolute z-50 mt-1 max-h-64 w-full overflow-auto rounded-xl border bg-white shadow-lg&quot;]/li[@class=&quot;cursor-pointer px-3 py-2 text-sm hover:bg-blue-50&quot;]</value>
+      <webElementGuid>dad3668f-943e-460e-8d4f-fca35a9f82b5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[2]/following::li[1]</value>
+      <webElementGuid>35625cba-ac2c-4a2d-88c6-4b1a9caa63da</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[3]/preceding::li[2]</value>
+      <webElementGuid>89cdc0b5-8307-4610-8c74-746967c7235c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='250203SO']/parent::*</value>
+      <webElementGuid>23cf0107-7baa-488b-af1c-e43f3bdbf4e1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//ul/li</value>
+      <webElementGuid>fef3ab40-3bca-4474-bc97-8180d3a9d5fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[(text() = '250203SO' or . = '250203SO')]</value>
+      <webElementGuid>84434286-34fc-402f-aedb-7434c9619319</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

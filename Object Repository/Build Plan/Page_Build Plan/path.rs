@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>path</name>
+   <tag></tag>
+   <elementGuidId>3b2150a4-127c-47c7-a505-db8b058c1aec</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>path</value>
+      <webElementGuid>24934c75-fe62-4c53-9e49-d7d94fa86fca</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>d</name>
+      <type>Main</type>
+      <value>M12 12m-1 0a1 1 0 1 0 2 0a1 1 0 1 0 -2 0</value>
+      <webElementGuid>61b67716-b045-4bce-98f0-190092183c4d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;:rc:&quot;)/svg[@class=&quot;tabler-icon tabler-icon-dots-vertical&quot;]/path[1]</value>
+      <webElementGuid>2db71520-776e-45c6-ab91-be2f1de5dc4b</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

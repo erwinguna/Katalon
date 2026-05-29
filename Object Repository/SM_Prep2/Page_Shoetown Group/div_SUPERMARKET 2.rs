@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_SUPERMARKET 2</name>
+   <tag></tag>
+   <elementGuidId>0043a301-ac48-4a0a-adff-ca7fef38b0ed</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.card.text-center.shadow.py-4.bg-white.border-primary.text-primary</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='__layout']/div/div[2]/div/div/div/div/div[2]/div/button/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>b4bfe8af-35a8-4508-b454-203b661b2035</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>card text-center shadow py-4 bg-white border-primary text-primary</value>
+      <webElementGuid>ccf77c57-45b5-4d3f-826e-2569c6ddb040</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SUPERMARKET 2</value>
+      <webElementGuid>3e3b6946-e796-459a-a4da-fa677bcdc16e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;__layout&quot;)/div[@class=&quot;bg-light&quot;]/div[@class=&quot;main min-vh-100&quot;]/div[@class=&quot;main-inner&quot;]/div[@class=&quot;container-fluid&quot;]/div[1]/div[1]/div[@class=&quot;row mx-auto align-items-stretch row-cols-1 row-cols-md-3&quot;]/div[@class=&quot;my-2 col&quot;]/button[@class=&quot;btn btn-block btn-white&quot;]/div[@class=&quot;card text-center shadow py-4 bg-white border-primary text-primary&quot;]</value>
+      <webElementGuid>757bf80a-52e3-4dc9-a7c5-f2813b53cbe2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='__layout']/div/div[2]/div/div/div/div/div[2]/div/button/div</value>
+      <webElementGuid>190a4d2e-d793-487c-a885-0f4fe02c061e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='DASHBOARD'])[1]/following::div[3]</value>
+      <webElementGuid>80a04d62-1f1c-4eb2-a376-7cfd34daa7fe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='DASHBOARD FG'])[1]/preceding::div[2]</value>
+      <webElementGuid>09bc78cd-a835-4234-aae8-f1c7ed50f794</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button/div</value>
+      <webElementGuid>df79e0c9-2e6d-4039-b7ac-661758be2139</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'SUPERMARKET 2' or . = 'SUPERMARKET 2')]</value>
+      <webElementGuid>128544bb-1690-401f-9331-b23b0478e8bb</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

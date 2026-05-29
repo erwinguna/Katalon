@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Master Rate Name</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>43914f91-514c-441b-a261-8583b65d478e</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7421cc29-c1d8-4b45-b848-b895c415a0ca</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1f444e4a-cc1e-4210-b2d2-02747949d068</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['sssssssssssss1','sssssssssssss2','sssssssssssss3','sssssssssssss4','sssssssssssss5','sssssssssssss6','sssssssssssss7','sssssssssssss8','sssssssssssss9','sssssssssssss10']</defaultValue>
+      <description></description>
+      <id>7421cc29-c1d8-4b45-b848-b895c415a0ca</id>
+      <masked>false</masked>
+      <name>value1</name>
+   </variable>
+   <variable>
+      <defaultValue>['aaaaaaaaa1','aaaaaaaaa2','aaaaaaaaa3','aaaaaaaaa4','aaaaaaaaa5','aaaaaaaaa6','aaaaaaaaa7','aaaaaaaaa8','aaaaaaaaa9','aaaaaaaa10']</defaultValue>
+      <description></description>
+      <id>1f444e4a-cc1e-4210-b2d2-02747949d068</id>
+      <masked>false</masked>
+      <name>value2</name>
+   </variable>
+</TestCaseEntity>

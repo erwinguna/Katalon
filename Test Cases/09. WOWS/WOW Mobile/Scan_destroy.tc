@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Scan_destroy</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>9bb20709-4a91-4063-bcf4-7214c6f1db95</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1c78122c-7c9d-4ca6-b78c-0fdd64ceb650</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['1291-KULY-0086','1291-KULY001-0082','1291-KULY-0082','1291-KULY-10211152','1291-KULY-BANK111','1291-KUL0-4M1T','1291-MOUY-9000','1291-MOUY-9001','1291-MOUY-9002','1291-MOUY-9003','1291-MOUY-9004','1291-MOUY-9005','1291-MOUY-9006','1291-MOUY-9007','1291-MOUY-9008','1291-MOUY-9009','1291-MOUY-9010']</defaultValue>
+      <description></description>
+      <id>1c78122c-7c9d-4ca6-b78c-0fdd64ceb650</id>
+      <masked>false</masked>
+      <name>barcode</name>
+   </variable>
+</TestCaseEntity>

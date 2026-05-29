@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Form (9)</name>
+   <tag></tag>
+   <elementGuidId>0b183e07-f2e3-4081-bd74-fa9902e22009</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//nav[@id='weighing/Upper-1/SM/HAZARDOUS/form']/a/div/div[2]/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>9e7329d5-0ebb-42bf-86d0-1f63175b4cb9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-41k7xt</value>
+      <webElementGuid>fa0eeb98-ef4f-4d13-bf24-1427da61ff74</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Form</value>
+      <webElementGuid>e78a1414-925c-4c01-a581-ab1b3e5b4ce9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;weighing/Upper-1/SM/HAZARDOUS/form&quot;)/a[1]/div[@class=&quot;MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters MuiListItemButton-root MuiListItemButton-gutters css-puskyc&quot;]/div[@class=&quot;MuiListItemText-root css-sqh3xd&quot;]/span[@class=&quot;MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-41k7xt&quot;]</value>
+      <webElementGuid>9229e0ff-f37c-4abe-be55-23379a2e8cb2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//nav[@id='weighing/Upper-1/SM/HAZARDOUS/form']/a/div/div[2]/span</value>
+      <webElementGuid>8ad06177-d01b-4533-8887-3f09fe0bdf83</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Data'])[3]/following::span[2]</value>
+      <webElementGuid>b347d0f6-123f-433c-a149-83539a752b6f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Form'])[3]/following::span[4]</value>
+      <webElementGuid>80753bbe-9d89-44be-8f0a-5555efab6dd9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Data'])[4]/preceding::span[4]</value>
+      <webElementGuid>2ddc1fe5-35f9-408c-8f46-7c6ffbfc01ae</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='History Print QR Code'])[1]/preceding::span[6]</value>
+      <webElementGuid>0fed9cc0-0aa9-4f9b-a02f-8de29bcc6551</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div[2]/div/div/div/div/div[2]/div[2]/div/div/div/div/nav/a/div/div[2]/span</value>
+      <webElementGuid>ed98c301-215f-4a68-9836-2caf97bebc88</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Form' or . = 'Form')]</value>
+      <webElementGuid>e16909b4-ff2a-4439-b62b-fdfd6f4fb008</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

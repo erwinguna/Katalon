@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_BM04-C Grade Upper</name>
+   <tag></tag>
+   <elementGuidId>f115ea4e-ee21-4369-8632-ecfc2170109f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='PopupLov_1002_P1002_REASON_dlg']/div[3]/div/div[3]/ul/li</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>//*[@class = 'popup-lov-highlight' and (contains(text(), 'C Grade Upper') or contains(., 'C Grade Upper'))]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#PopupLov_1002_P1002_REASON_dlg > div.a-PopupLOV-results.a-TMV.js-no-select > div.a-TMV-body > div.a-TMV-w-scroll > ul.a-IconList > li.a-IconList-item</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>3a2c399f-935c-4e49-9f50-d01e219b1509</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>BM04-C Grade Upper</value>
+      <webElementGuid>f21734cc-f7c3-4715-84fc-1c9f1f582250</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>popup-lov-highlight</value>
+      <webElementGuid>11e9582b-7fed-49ab-aea6-135751094748</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>option</value>
+      <webElementGuid>2d607e62-5d89-403c-b40a-e52efd8bf81c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>fef145d9-947e-4278-90ad-cd6179e5252d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-selected</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>69a16d77-d3d8-48db-bd43-17ea9b2a080d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>contains</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>C Grade Upper</value>
+      <webElementGuid>b67fdbd1-1621-4bc0-99f2-b098cc843f61</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;PopupLov_1002_P1002_REASON_dlg&quot;)/div[@class=&quot;a-PopupLOV-results a-TMV js-no-select&quot;]/div[@class=&quot;a-TMV-body&quot;]/div[@class=&quot;a-TMV-w-scroll&quot;]/ul[@class=&quot;a-IconList&quot;]/li[@class=&quot;a-IconList-item&quot;]</value>
+      <webElementGuid>1f3e353c-c009-407f-831f-357fb6025c8c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='PopupLov_1002_P1002_REASON_dlg']/div[3]/div/div[3]/ul/li</value>
+      <webElementGuid>1e276d85-6b2b-4dcf-bd74-28d315b855bb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Presented in 3 rows'])[1]/following::li[1]</value>
+      <webElementGuid>a112fc41-2af3-4212-b1e8-a4d510bd073d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No results found.'])[7]/following::li[1]</value>
+      <webElementGuid>4d8ee1f5-4be6-41e3-a1bf-017f579afd4a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='BM04-']/parent::*</value>
+      <webElementGuid>f90fe1b5-0b9d-4063-a543-2852a2346aff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[9]/div[2]/div[3]/div/div[3]/ul/li</value>
+      <webElementGuid>00eabfa5-9ecf-4dee-950c-6f5ec2754f52</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[(text() = 'BM04-C Grade Upper' or . = 'BM04-C Grade Upper')]</value>
+      <webElementGuid>8310d7fc-2359-4de6-b871-95332ac26118</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

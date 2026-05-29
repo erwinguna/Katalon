@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>user Transaction (PCC-B-BM)</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>4c5e27d2-358b-4d8d-bffc-b36c909fba09</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>87258cba-510c-4e7c-b633-67329a3aa59b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['BM2601220010-A\n','BM2601210040-A\n','BM2601210044-A\n']</defaultValue>
+      <description></description>
+      <id>87258cba-510c-4e7c-b633-67329a3aa59b</id>
+      <masked>false</masked>
+      <name>reqnumber</name>
+   </variable>
+</TestCaseEntity>

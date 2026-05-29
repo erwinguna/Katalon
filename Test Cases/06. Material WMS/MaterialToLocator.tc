@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>MaterialToLocator</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>de24b8e0-bce9-46ad-b6bf-85fac58ad579</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0cdc637a-7472-4d98-8c8d-a758cf4e00b1</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a6c5add5-564d-4d1b-aac8-5d742f12e6b0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a6c5add5-564d-4d1b-aac8-5d742f12e6b0</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a6c5add5-564d-4d1b-aac8-5d742f12e6b0</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['111-CHM2.A.05.00.01','111-CHM2.C.12.00.01','111-CHM2.C.06.00.01']</defaultValue>
+      <description></description>
+      <id>0cdc637a-7472-4d98-8c8d-a758cf4e00b1</id>
+      <masked>false</masked>
+      <name>locator</name>
+   </variable>
+   <variable>
+      <defaultValue>['65818509-a93a-4244-8b28-acf7bb6acda5',	'ec3280f6-303a-4f1b-a17b-0e6c18693c5d',	'1ae07eee-fc55-401b-a0d2-db34d1e09acd',	'88030387-6902-4dc1-9ea6-04a487252775',	'00a6ea2b-cea4-45e5-92f3-25a67710f3b6']</defaultValue>
+      <description></description>
+      <id>a6c5add5-564d-4d1b-aac8-5d742f12e6b0</id>
+      <masked>false</masked>
+      <name>qrcode1</name>
+   </variable>
+   <variable>
+      <defaultValue>['f70e88c3-27ef-4dde-b3be-3e4913daf658',	'e130c7b7-0e4a-45a1-b503-a2d81315a3f7',	'31fadb2f-f753-464d-9fc0-fcc95ec2e716',	'9ea7ef16-6a9b-434d-b8eb-28a8a250330e',	'8e30ce96-744d-406e-850d-e260c1ecc67d']</defaultValue>
+      <description></description>
+      <id>a6c5add5-564d-4d1b-aac8-5d742f12e6b0</id>
+      <masked>false</masked>
+      <name>qrcode2</name>
+   </variable>
+   <variable>
+      <defaultValue>['11e84b0e-b36b-410b-83e2-01193dc6c739',	'ea1fdcf2-9060-40f3-9e93-4bd12b3831ef',	'5e613715-af1a-4ce8-818c-2a95f58afa16',	'a31f655f-bc50-4be9-80bc-c00e5a6af16b',	'09a5d44d-58dc-4e9e-8489-4c486d940a9b']</defaultValue>
+      <description></description>
+      <id>a6c5add5-564d-4d1b-aac8-5d742f12e6b0</id>
+      <masked>false</masked>
+      <name>qrcode3</name>
+   </variable>
+</TestCaseEntity>

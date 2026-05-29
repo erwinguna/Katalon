@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>user transac - Review Material</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>7b1f9a6f-9a06-4d18-b999-25c251622f0d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d78cb02d-cc16-4779-a207-0e47725d2d47</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>249b838f-8a65-4d49-be29-5c24605958c3</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>678bde41-ed3d-477c-8a55-4292e94434a8</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>10a9c915-b97d-40c4-ad03-c8e521a6e26c</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['FV6141-102','FZ2155-102','II7343-100','343938-639']</defaultValue>
+      <description></description>
+      <id>d78cb02d-cc16-4779-a207-0e47725d2d47</id>
+      <masked>false</masked>
+      <name>style</name>
+   </variable>
+   <variable>
+      <defaultValue>['all', 'adhesive', 'upper', 'bottom']</defaultValue>
+      <description></description>
+      <id>249b838f-8a65-4d49-be29-5c24605958c3</id>
+      <masked>false</masked>
+      <name>area</name>
+   </variable>
+   <variable>
+      <defaultValue>['Bon Merah', 'Bon Biru']</defaultValue>
+      <description></description>
+      <id>678bde41-ed3d-477c-8a55-4292e94434a8</id>
+      <masked>false</masked>
+      <name>request_type</name>
+   </variable>
+   <variable>
+      <defaultValue>['7221118', '443']</defaultValue>
+      <description></description>
+      <id>10a9c915-b97d-40c4-ad03-c8e521a6e26c</id>
+      <masked>false</masked>
+      <name>nik</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_DraftFinal</name>
+   <tag></tag>
+   <elementGuidId>f7bc4d70-e375-4b45-b7dd-b77034c48f26</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//nav[@id='build-plan-list/draft-final']/a/div/div/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>251f6d75-0aa2-4066-9a99-9e2d14ac6cc4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-1nfa4tf</value>
+      <webElementGuid>b5335ecf-3201-4b2a-9690-02f74dc43dd0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Draft/Final</value>
+      <webElementGuid>67444125-91c1-4142-bcab-6ac007809cbc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;build-plan-list/draft-final&quot;)/a[1]/div[@class=&quot;MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters MuiListItemButton-root MuiListItemButton-gutters css-7jhqde&quot;]/div[@class=&quot;MuiListItemText-root css-4p97o3&quot;]/span[@class=&quot;MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-1nfa4tf&quot;]</value>
+      <webElementGuid>3bffea0e-552d-4b85-b674-a03f6d81dbff</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//nav[@id='build-plan-list/draft-final']/a/div/div/span</value>
+      <webElementGuid>803d3e2c-8cb0-43ab-8e7d-fb617b7f6135</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Release'])[1]/following::span[2]</value>
+      <webElementGuid>c4849d0d-f781-49c5-826b-859d4f68babf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Uploaded File'])[1]/following::span[6]</value>
+      <webElementGuid>181e5844-3fbc-4f63-9af7-397ec7cb15d5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='TOOLS &amp; UTILITIES'])[1]/preceding::span[4]</value>
+      <webElementGuid>93b0a1fc-a1f5-45aa-ace2-09f4b99c2f79</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Approved Capacity'])[1]/preceding::span[8]</value>
+      <webElementGuid>442f0d46-09fc-41fe-aeda-91b58693f666</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Draft/Final']/parent::*</value>
+      <webElementGuid>8485bb72-c8c5-41cb-b188-761da86c6c40</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div/nav[2]/a/div/div/span</value>
+      <webElementGuid>792069b6-ea3d-4c4a-84dc-15f5a06fd138</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Draft/Final' or . = 'Draft/Final')]</value>
+      <webElementGuid>2d33b3bd-6129-4ebf-97f7-b2035952bf9a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

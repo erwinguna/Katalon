@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BDTS_rubber-Planning - device - Zyrex</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>c7211fa0-2382-400e-bb40-18495b7b3595</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>7dc36737-79db-42c5-97f8-f28e381f5c88</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>11644638-b656-47cf-9412-4d558d7f0dc6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3e74d363-4883-429f-81ab-83193a710888</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d7a21568-e414-451b-ae28-2ff7ad073dd7</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['2','3']</defaultValue>
+      <description></description>
+      <id>7dc36737-79db-42c5-97f8-f28e381f5c88</id>
+      <masked>false</masked>
+      <name>shift</name>
+   </variable>
+   <variable>
+      <defaultValue>['5']</defaultValue>
+      <description></description>
+      <id>11644638-b656-47cf-9412-4d558d7f0dc6</id>
+      <masked>false</masked>
+      <name>crafted</name>
+   </variable>
+   <variable>
+      <defaultValue>['Killshot', 'Challenge', 'Royale', 'Waffle', 'Vision', 'Dynamo', 'Heights', '4', 'Crosscourt']</defaultValue>
+      <description></description>
+      <id>3e74d363-4883-429f-81ab-83193a710888</id>
+      <masked>false</masked>
+      <name>model</name>
+   </variable>
+   <variable>
+      <defaultValue>['Max', '2', 'GS', 'free', 'Tennis', 'Valiant', 'Vapor', 'zoom']</defaultValue>
+      <description></description>
+      <id>d7a21568-e414-451b-ae28-2ff7ad073dd7</id>
+      <masked>false</masked>
+      <name>model2</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BDTS_rubber-Defect</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>dd1a2f9f-3fcb-4e88-b48a-acc068745948</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2688ab63-db6b-49f1-8060-7f378b405a93</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['1']</defaultValue>
+      <description></description>
+      <id>2688ab63-db6b-49f1-8060-7f378b405a93</id>
+      <masked>false</masked>
+      <name>shift</name>
+   </variable>
+</TestCaseEntity>

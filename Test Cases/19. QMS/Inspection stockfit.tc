@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Inspection stockfit</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>9b7a9f2f-7be6-4927-b06c-4ff7f63805ea</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>41bdd89c-612d-4ba1-b686-f3250433e906</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>d249b66a-003e-4b23-9d06-e726cd52dd6d</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c852ae7c-500e-4aec-b278-69f961291b17</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f73ffbfb-fe27-43d5-b6e7-062377ad2973</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>514804fc-d64c-4801-99a5-8346c0d066ab</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['4510470019-90',	'4510656122-10',	'6200551741-100',	'4510473688-10', '3503754854-10']</defaultValue>
+      <description></description>
+      <id>41bdd89c-612d-4ba1-b686-f3250433e906</id>
+      <masked>false</masked>
+      <name>po</name>
+   </variable>
+   <variable>
+      <defaultValue>['250106SO',	'250804SO',	'250106SO',	'250106SO',	'250519SO']</defaultValue>
+      <description></description>
+      <id>d249b66a-003e-4b23-9d06-e726cd52dd6d</id>
+      <masked>false</masked>
+      <name>bucket</name>
+   </variable>
+   <variable>
+      <defaultValue>['DH3158-008',	'FQ8289-001',	'DH3158-100',	'DH3158-008',	'844881-005']</defaultValue>
+      <description></description>
+      <id>c852ae7c-500e-4aec-b278-69f961291b17</id>
+      <masked>false</masked>
+      <name>stylecode</name>
+   </variable>
+   <variable>
+      <defaultValue>['110',	'210',	'109',	'110',	'107']</defaultValue>
+      <description></description>
+      <id>f73ffbfb-fe27-43d5-b6e7-062377ad2973</id>
+      <masked>false</masked>
+      <name>ncvs</name>
+   </variable>
+   <variable>
+      <defaultValue>['110',	'210',	'109',	'110',	'107']</defaultValue>
+      <description></description>
+      <id>514804fc-d64c-4801-99a5-8346c0d066ab</id>
+      <masked>false</masked>
+      <name>ncvsactual</name>
+   </variable>
+</TestCaseEntity>

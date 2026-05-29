@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BC 25 Dokumen</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>b7923cec-959f-4f9c-831a-2b5260487c9f</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8bdad058-a3eb-47ef-8a33-dd7e7b43c174</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>5aa7e0bb-3757-4c7e-9465-d9467811c1a9</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['380','217','315','315','315','315','315']</defaultValue>
+      <description></description>
+      <id>8bdad058-a3eb-47ef-8a33-dd7e7b43c174</id>
+      <masked>false</masked>
+      <name>jenis</name>
+   </variable>
+   <variable>
+      <defaultValue>['ADF0001','ADF0002','ADF0003','ADF0004','ADF0005','ADF0006','ADF0007']</defaultValue>
+      <description></description>
+      <id>5aa7e0bb-3757-4c7e-9465-d9467811c1a9</id>
+      <masked>false</masked>
+      <name>dok</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_DASHBOARD</name>
+   <tag></tag>
+   <elementGuidId>aa415dc9-0249-472b-be06-d4d03553685e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='__layout']/div/div[2]/div/div/div/div/div[2]/div[2]/button/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>3f7b93a2-ded0-419c-81d2-ad7f7081887d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>card text-center shadow py-4 bg-white border-primary text-primary</value>
+      <webElementGuid>e52ccf4e-7ed0-418f-907b-5ba978e2346d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>DASHBOARD</value>
+      <webElementGuid>4ac5151f-1735-4fab-8259-81f258a50474</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;__layout&quot;)/div[@class=&quot;bg-light&quot;]/div[@class=&quot;main min-vh-100&quot;]/div[@class=&quot;main-inner&quot;]/div[@class=&quot;container-fluid&quot;]/div[1]/div[1]/div[@class=&quot;row mx-auto align-items-stretch row-cols-1 row-cols-md-3&quot;]/div[@class=&quot;my-2 col&quot;]/button[@class=&quot;btn btn-block btn-white&quot;]/div[@class=&quot;card text-center shadow py-4 bg-white border-primary text-primary&quot;]</value>
+      <webElementGuid>9ed5bd5d-35a2-4e68-921a-37e8595e8a87</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='__layout']/div/div[2]/div/div/div/div/div[2]/div[2]/button/div</value>
+      <webElementGuid>3242b52f-3aed-4d18-81bb-413ee5c47b7b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='REPORT'])[1]/following::div[2]</value>
+      <webElementGuid>19cd8165-d028-4c4e-b2cc-a0230d4f5a19</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='SMART KEEPING SAMPLE'])[1]/preceding::div[2]</value>
+      <webElementGuid>44c0fa52-4bd9-4a9a-b134-f91f29c90910</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/button/div</value>
+      <webElementGuid>5360ef9b-b6d1-48bc-a90f-8713a95b9789</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'DASHBOARD' or . = 'DASHBOARD')]</value>
+      <webElementGuid>39cc7905-850c-4947-828b-3170d401dc13</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Uploaded File</name>
+   <tag></tag>
+   <elementGuidId>866798f3-5d8d-46e8-85df-3466aad25a06</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#uploaded > a > div.MuiButtonBase-root.MuiListItemButton-root.MuiListItemButton-gutters.MuiListItemButton-root.MuiListItemButton-gutters.css-7jhqde</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//nav[@id='uploaded']/a/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>c84baea2-b14e-4e0d-8c74-3fbbf731f3e5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters MuiListItemButton-root MuiListItemButton-gutters css-7jhqde</value>
+      <webElementGuid>9b5613e1-ad7e-41c8-87d2-db9717cdc4d8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>fede7ee8-39f0-4110-a8e0-420e13c142bd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>c4ddb7dd-1701-4e07-811b-e5838853cdcf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Uploaded File</value>
+      <webElementGuid>589fe994-22e2-4fae-be9a-ceadaa42c17a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__variable_1e4310 __variable_c3aa02&quot;]/main[@class=&quot;MuiContainer-root MuiContainer-disableGutters css-1g0onsz&quot;]/div[1]/nav[@class=&quot;MuiBox-root css-v9a741&quot;]/div[@class=&quot;MuiDrawer-root MuiDrawer-anchorLeft MuiDrawer-docked css-1ug6bq8&quot;]/div[@class=&quot;MuiPaper-root MuiPaper-elevation MuiPaper-elevation0 MuiDrawer-paper MuiDrawer-paperAnchorLeft MuiDrawer-paperAnchorDockedLeft css-4dfrfx&quot;]/div[@class=&quot;MuiBox-root css-1lxixfd&quot;]/div[1]/div[@class=&quot;MuiBox-root css-1hwm8zt&quot;]/ul[@class=&quot;MuiList-root MuiList-padding css-1bregql&quot;]/nav[@id=&quot;uploaded&quot;]/a[1]/div[@class=&quot;MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters MuiListItemButton-root MuiListItemButton-gutters css-7jhqde&quot;]</value>
+      <webElementGuid>e1783993-df78-4b73-bbb9-a977ed6ac0a9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//nav[@id='uploaded']/a/div</value>
+      <webElementGuid>9b183442-6f9d-4686-9541-52582e18c5b7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Data Comparison'])[1]/following::div[1]</value>
+      <webElementGuid>bcb0b93a-88bb-4684-b937-c28a4597f4ba</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Dashboard'])[1]/following::div[4]</value>
+      <webElementGuid>2e99199c-e63a-4ea7-8a4c-916a54ae479c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Release'])[1]/preceding::div[4]</value>
+      <webElementGuid>c92ff721-3b9e-4595-b84a-9e10053398e2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//nav[3]/a/div</value>
+      <webElementGuid>1aad5259-3921-467b-a2f8-67c98d7728bd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'Uploaded File' or . = 'Uploaded File')]</value>
+      <webElementGuid>4d578bc3-319d-40f1-a9db-dcdf556c815a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

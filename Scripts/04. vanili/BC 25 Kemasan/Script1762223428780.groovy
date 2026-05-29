@@ -1,0 +1,63 @@
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+
+WebUI.openBrowser('')
+
+WebUI.navigateToUrl('http://10.1.1.40:41/login')
+
+WebUI.setText(findTestObject('Object Repository/Vanili/Page_Vanili - Login/input_Opps_username'), 'mahiizzar')
+
+WebUI.setEncryptedText(findTestObject('Object Repository/Vanili/Page_Vanili - Login/input_Opps_password'), 'RigbBhfdqODKcAsiUrg+1Q==')
+
+WebUI.click(findTestObject('Object Repository/Vanili/Page_Vanili - Login/button_Login'))
+
+WebUI.click(findTestObject('Object Repository/Vanili/Page_General Dashboard/span_Dokumen TPB'))
+
+WebUI.click(findTestObject('Vanili/Page_General Dashboard/a_BC 2.5'))
+
+WebUI.click(findTestObject('Object Repository/Vanili/Page_Dokumen BC 2.6.1/button_Aksi'))
+
+WebUI.click(findTestObject('Object Repository/Vanili/Page_Dokumen BC 2.6.1/a_Edit'))
+
+WebUI.click(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/button_Selanjutnya'))
+
+WebUI.click(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/button_Selanjutnya_1'))
+
+WebUI.click(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/button_Selanjutnya_1_2'))
+
+WebUI.click(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/button_Selanjutnya_1_2_3'))
+
+jenis.eachWithIndex({ def jenis_in, def Index ->
+        WebUI.click(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/button_Tambah'))
+
+        WebUI.click(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/span__select2-kodeJenisKemasan-container'))
+
+        WebUI.setText(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/input_Simpan_select2-search__field'), 
+            jenis_in)
+
+        WebUI.sendKeys(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/input_Simpan_select2-search__field'), 
+            Keys.chord(Keys.ENTER))
+
+        WebUI.setText(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/input__jumlahKemasan'), jumlah[Index])
+
+        WebUI.setText(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/input__merkKemasan'), Merk[Index])
+
+        WebUI.click(findTestObject('Object Repository/Vanili/Page_Input Dokumen BC 2.6.1/button_Save'))
+    })
+

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>loop edit nomor aju</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>26101234-ef0c-4d9b-954a-0b911a532c5a</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c8f84d11-3444-4598-a7ea-44a332eb0f20</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>ccc521a5-2654-4471-a964-42455e5f3d3e</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>36625ae1-6947-4eea-a5b7-987a19276c6b</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['1A','1B','1D','1F','1G','1W','AH','IL','OB','OC']</defaultValue>
+      <description></description>
+      <id>c8f84d11-3444-4598-a7ea-44a332eb0f20</id>
+      <masked>false</masked>
+      <name>jenis</name>
+   </variable>
+   <variable>
+      <defaultValue>['1200','1000','1250','1150','1200','1500','2350','1250','3200','2000']</defaultValue>
+      <description></description>
+      <id>ccc521a5-2654-4471-a964-42455e5f3d3e</id>
+      <masked>false</masked>
+      <name>jumlah</name>
+   </variable>
+   <variable>
+      <defaultValue>['ADF0001','ADF0002','ADF0003','ADF0004','ADF0005','ADF0006','ADF0007','ADF0008','ADF0009','ADF0010',]</defaultValue>
+      <description></description>
+      <id>36625ae1-6947-4eea-a5b7-987a19276c6b</id>
+      <masked>false</masked>
+      <name>Merk</name>
+   </variable>
+</TestCaseEntity>

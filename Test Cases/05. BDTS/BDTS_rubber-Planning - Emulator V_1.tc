@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BDTS_rubber-Planning - Emulator V_1</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>80b48922-f198-47c8-8deb-fdc8c1d6e921</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>669a3d7d-a1ea-4df0-be5e-1327b6e512eb</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>1a357f21-99a0-41fa-869a-a6472973bf90</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>0f3d9d0d-e350-483a-bad5-3656d85218ff</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>49196da6-caec-4305-bac7-8280c25122c1</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['1']</defaultValue>
+      <description></description>
+      <id>669a3d7d-a1ea-4df0-be5e-1327b6e512eb</id>
+      <masked>false</masked>
+      <name>shift</name>
+   </variable>
+   <variable>
+      <defaultValue>['2','3','4','5','6','7','8','9']</defaultValue>
+      <description></description>
+      <id>1a357f21-99a0-41fa-869a-a6472973bf90</id>
+      <masked>false</masked>
+      <name>crafted</name>
+   </variable>
+   <variable>
+      <defaultValue>['Swoosh', 'Challenge', 'Roshe', 'Waffle', 'JR', 'Venture', 'Heights', '4', 'Novice']</defaultValue>
+      <description></description>
+      <id>0f3d9d0d-e350-483a-bad5-3656d85218ff</id>
+      <masked>false</masked>
+      <name>model</name>
+   </variable>
+   <variable>
+      <defaultValue>['Max', '2', 'GS', 'free', 'Midsole', 'Valiant', 'Vapor', 'zoom']</defaultValue>
+      <description></description>
+      <id>49196da6-caec-4305-bac7-8280c25122c1</id>
+      <masked>false</masked>
+      <name>model2</name>
+   </variable>
+</TestCaseEntity>

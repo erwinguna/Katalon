@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>kemasan_261</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>b9374f22-bd7c-4952-bc16-efd45d926902</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>06d431eb-1a7e-4dec-bf2b-50bea3688da6</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>029f5d97-f291-4932-9ccc-f7d9dd884318</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>182c6fdc-e99e-49bf-b439-6ff105b53afa</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['1A','1B','1D','1F','1G','1W','AH','IL','OB','OC']</defaultValue>
+      <description></description>
+      <id>06d431eb-1a7e-4dec-bf2b-50bea3688da6</id>
+      <masked>false</masked>
+      <name>jenis</name>
+   </variable>
+   <variable>
+      <defaultValue>['1200','1000','1250','1150','1200','1500','2350','1250','3200','2000']</defaultValue>
+      <description></description>
+      <id>029f5d97-f291-4932-9ccc-f7d9dd884318</id>
+      <masked>false</masked>
+      <name>jumlah</name>
+   </variable>
+   <variable>
+      <defaultValue>['ADF0001','ADF0002','ADF0003','ADF0004','ADF0005','ADF0006','ADF0007','ADF0008','ADF0009','ADF0010',]</defaultValue>
+      <description></description>
+      <id>182c6fdc-e99e-49bf-b439-6ff105b53afa</id>
+      <masked>false</masked>
+      <name>Merk</name>
+   </variable>
+</TestCaseEntity>

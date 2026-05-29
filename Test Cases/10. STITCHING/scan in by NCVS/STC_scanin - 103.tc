@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>STC_scanin - 103</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>109f6a0c-094e-45b7-9da9-40a1f33607f5</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e322e974-193e-4a67-b44c-f9c77ee74770</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>[]</defaultValue>
+      <description></description>
+      <id>e322e974-193e-4a67-b44c-f9c77ee74770</id>
+      <masked>false</masked>
+      <name>qrcode</name>
+   </variable>
+</TestCaseEntity>

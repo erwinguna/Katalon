@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_OS401756-1</name>
+   <tag></tag>
+   <elementGuidId>57bf1bc7-6107-4fb0-9d34-f36ee1d253a5</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>p.MuiTypography-root.MuiTypography-body2.css-m06fgn</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(.//*[normalize-space(text()) and normalize-space(.)='of'])[2]/following::p[3]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>425bf96a-4be5-431f-be88-37e39b1be2e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>MuiTypography-root MuiTypography-body2 css-m06fgn</value>
+      <webElementGuid>cc3b87c9-c23b-4468-b69d-08fd5eaea367</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>OS401756-1</value>
+      <webElementGuid>3d12b63a-d19a-4fb8-b7ec-202c950180b4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__variable_1e4310 __variable_c3aa02&quot;]/div[@class=&quot;MuiPopper-root css-1of1qmt&quot;]/div[@class=&quot;MuiBox-root css-mjyave&quot;]/div[@class=&quot;MuiBox-root css-jg6hub&quot;]/p[@class=&quot;MuiTypography-root MuiTypography-body2 css-m06fgn&quot;]</value>
+      <webElementGuid>ab0cc5e2-6a48-41ac-9019-6fa080a119c0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='of'])[2]/following::p[3]</value>
+      <webElementGuid>50495840-4aeb-4895-b979-21c4d50bf5c7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Page'])[1]/following::p[3]</value>
+      <webElementGuid>4298a736-f402-4397-a083-c3915220a09b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='OS401756-1']/parent::*</value>
+      <webElementGuid>77be19df-d2b9-4150-864e-0356d3fd6a25</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/p</value>
+      <webElementGuid>a4581baa-a5c6-481f-b17e-9f2b5a2eedc9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'OS401756-1' or . = 'OS401756-1')]</value>
+      <webElementGuid>29edeedb-c66f-460e-b846-dabbd8c0534e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

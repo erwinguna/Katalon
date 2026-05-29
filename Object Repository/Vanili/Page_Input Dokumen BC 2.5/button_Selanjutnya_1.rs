@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Selanjutnya_1</name>
+   <tag></tag>
+   <elementGuidId>13db22c6-40bc-491f-b2b0-bcf5f3749765</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#next-entitas</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='next-entitas']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>021315cc-e711-40d5-b846-09f6d6a25681</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-primary</value>
+      <webElementGuid>1abd00e0-37e0-4cd2-8b31-992014b5de92</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>90ae8369-9a06-41a7-83d8-bb92c280d8c5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>btnNextEntitas()</value>
+      <webElementGuid>b664e018-c704-4aec-93b3-42cfccdea35e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>next-entitas</value>
+      <webElementGuid>d37855f8-cf62-41e3-8dc4-cffee3804635</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Selanjutnya 
+                    
+                </value>
+      <webElementGuid>be5eee05-f563-43bb-b546-162c3b7f3a41</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;next-entitas&quot;)</value>
+      <webElementGuid>5831a3ce-c38f-4cfb-a50a-7106a6728d19</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='next-entitas']</value>
+      <webElementGuid>5a266e33-039d-4af3-8f55-af72ca375078</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='form-entitas']/div/div[4]/button</value>
+      <webElementGuid>69825e06-bcb3-4834-b855-01d8180547dd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='JL. RAYA SERANG KM.24, BALARAJA, TANGERANG - BALARAJA, BALARAJA, TANGERANG, BANTEN'])[2]/following::button[1]</value>
+      <webElementGuid>85450bbb-563e-46c1-8a5b-23c1443856f8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Alamat'])[3]/following::button[1]</value>
+      <webElementGuid>b6dfb87c-a2ea-43e5-8a59-a4bbfdffe27b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sebelumnya'])[1]/preceding::button[1]</value>
+      <webElementGuid>92f9cbf0-a413-409e-80ef-6f0fbfc2acc2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/form/div/div[4]/button</value>
+      <webElementGuid>6a956e66-73cc-4555-8665-0c1342177d48</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and @id = 'next-entitas' and (text() = 'Selanjutnya 
+                    
+                ' or . = 'Selanjutnya 
+                    
+                ')]</value>
+      <webElementGuid>737a77cd-334c-42ea-ad6d-7096b2080c98</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

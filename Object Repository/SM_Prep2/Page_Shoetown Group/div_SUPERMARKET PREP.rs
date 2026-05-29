@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_SUPERMARKET PREP</name>
+   <tag></tag>
+   <elementGuidId>6d8e0646-b448-4d58-b73b-7aeb74ff033c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='__layout']/div/div[2]/div/div/div/div/div[2]/div[4]/button/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>b1c0fb07-e279-4cc6-8b84-c1381d8f6a32</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>card text-center shadow py-4 bg-white border-primary text-primary</value>
+      <webElementGuid>b903ca47-8670-4ea1-8fa7-0907d5268a9c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>SUPERMARKET PREP</value>
+      <webElementGuid>71eaf992-1295-4df8-aea3-713eef4a537f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;__layout&quot;)/div[@class=&quot;bg-light&quot;]/div[@class=&quot;main min-vh-100&quot;]/div[@class=&quot;main-inner&quot;]/div[@class=&quot;container-fluid&quot;]/div[1]/div[1]/div[@class=&quot;row mx-auto align-items-stretch row-cols-1 row-cols-md-3&quot;]/div[@class=&quot;my-2 col&quot;]/button[@class=&quot;btn btn-block btn-white&quot;]/div[@class=&quot;card text-center shadow py-4 bg-white border-primary text-primary&quot;]</value>
+      <webElementGuid>52dd03b8-3772-447c-a806-d47450d74a1d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='__layout']/div/div[2]/div/div/div/div/div[2]/div[4]/button/div</value>
+      <webElementGuid>19d972e6-b539-4abb-bc43-fa3a453ab780</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='REPORT XC STG'])[1]/following::div[2]</value>
+      <webElementGuid>ef987833-bcca-4931-a689-a2fb5cc2027a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='REPORT FG'])[1]/following::div[5]</value>
+      <webElementGuid>915be440-be7f-47a6-bd95-e7c8d36df64b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='REPORT PPIC'])[1]/preceding::div[2]</value>
+      <webElementGuid>e36667f6-0c14-4ba0-a1ea-b248420aafc5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/button/div</value>
+      <webElementGuid>fef14367-daa8-40c8-af3d-76d42bb29a16</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'SUPERMARKET PREP' or . = 'SUPERMARKET PREP')]</value>
+      <webElementGuid>822a58fb-161d-4c03-9840-175603d1d534</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

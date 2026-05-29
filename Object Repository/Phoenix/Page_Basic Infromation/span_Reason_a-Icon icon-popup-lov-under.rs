@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Reason_a-Icon icon-popup-lov-under</name>
+   <tag></tag>
+   <elementGuidId>a96ccd31-6432-4cc4-ba90-8f34138084a0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='P1002_REASON_lov_btn']/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#P1002_REASON_lov_btn > span.a-Icon.icon-popup-lov-under</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>4c00a526-f324-4e7c-81ce-843cb26ae966</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>a-Icon icon-popup-lov-under</value>
+      <webElementGuid>022a25ee-cafe-4678-a1bd-7244cf50ddde</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;P1002_REASON_lov_btn&quot;)/span[@class=&quot;a-Icon icon-popup-lov-under&quot;]</value>
+      <webElementGuid>4e99143d-b6d1-4d82-87d7-fe0c0a4bb9a3</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//button[@id='P1002_REASON_lov_btn']/span</value>
+      <webElementGuid>77e52284-0a4f-4419-a332-6d0d62102297</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div[2]/div/div[2]/div/div/button/span</value>
+      <webElementGuid>d29601b7-9371-423d-8717-3296376eed3f</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

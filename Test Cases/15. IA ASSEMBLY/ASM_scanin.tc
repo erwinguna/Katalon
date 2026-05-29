@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ASM_scanin</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>af6a4d4b-21cb-4304-8fe3-7812a43edc9d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c87d9679-6b80-4325-bf03-f76f2c830880</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['8E65DC97-C1F6-45A1-8026-A9B52630078F-109\n',
+'8E01FC98-45AF-4C0C-9AF1-F84DD14FCAF2-109\n',
+'8DE68803-4ACE-481B-9B8E-1CABF187935A-109\n',
+'8DB48A30-4037-42B4-886B-376053DCCC16-109\n',
+'8D92D40A-F909-4905-9443-D9EEFD2873AA-109\n',
+'8D49859F-3AA3-44B6-9740-42D05862A22B-109\n',
+'8D3AA9A4-1F1C-47ED-8822-9B9D12171DAF-109\n',
+'8CFD76D0-3F39-435B-B468-5A056538209B-109\n',
+'8CDAAE59-F692-47A2-AF82-8961746DF14F-109\n',
+'8CD05960-6F10-4FF2-9AAA-2FFEA4ADA162-109\n',
+'8C787E03-9BE4-434A-9426-6718A0BBA6CA-109\n',
+'8C74B701-E5DB-498F-A3B0-19F47129C7E2-109\n',
+'8C2AAA39-844E-4D0C-89E5-D5FF9DA59150-109\n']</defaultValue>
+      <description></description>
+      <id>c87d9679-6b80-4325-bf03-f76f2c830880</id>
+      <masked>false</masked>
+      <name>qrcode</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,30 @@
+{
+  "keywordFileContentHash": "4C2F6C9C1BF298A75B139E57F228FC2A",
+  "keywordClasses": [
+    {
+      "name": "deviceip.address",
+      "keywordMethods": [
+        {
+          "name": "getDeviceDetails",
+          "parameters": [
+            {
+              "name": "testCaseName",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": ""
+        }
+      ]
+    }
+  ],
+  "javadocParsed": true
+}

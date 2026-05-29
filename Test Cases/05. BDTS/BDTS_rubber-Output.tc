@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>BDTS_rubber-Output</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>d6e61e56-3fce-4e50-b854-811b5d6e4c82</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8309e1c4-bed8-4872-81ab-6d3e105064e7</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8a5bf637-2d45-4356-a80a-2fa3d2e7083c</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>268f7914-a4f5-43ca-9e7f-17e2360d2747</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2abbabd9-dc21-42e8-8bc6-f88214607a24</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>b5a7b35a-c755-4c01-856c-643a6e5e01df</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4ac37e4a-4d4b-4d22-8195-1c1c279c8d10</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['1']</defaultValue>
+      <description></description>
+      <id>8309e1c4-bed8-4872-81ab-6d3e105064e7</id>
+      <masked>false</masked>
+      <name>shift</name>
+   </variable>
+   <variable>
+      <defaultValue>['5', '5', '5', '10', '2', '3', '5']</defaultValue>
+      <description></description>
+      <id>8a5bf637-2d45-4356-a80a-2fa3d2e7083c</id>
+      <masked>false</masked>
+      <name>output1</name>
+   </variable>
+   <variable>
+      <defaultValue>['5', '10', '3', '5', '5', '5', '2']</defaultValue>
+      <description></description>
+      <id>268f7914-a4f5-43ca-9e7f-17e2360d2747</id>
+      <masked>false</masked>
+      <name>output2</name>
+   </variable>
+   <variable>
+      <defaultValue>['5', '7', '3', '3', '2', '10', '5']</defaultValue>
+      <description></description>
+      <id>2abbabd9-dc21-42e8-8bc6-f88214607a24</id>
+      <masked>false</masked>
+      <name>output3</name>
+   </variable>
+   <variable>
+      <defaultValue>['5', '5', '10', '3', '7', '2', '3']</defaultValue>
+      <description></description>
+      <id>b5a7b35a-c755-4c01-856c-643a6e5e01df</id>
+      <masked>false</masked>
+      <name>output4</name>
+   </variable>
+   <variable>
+      <defaultValue>['5', '7', '3', '3', '2', '10', '5']</defaultValue>
+      <description></description>
+      <id>4ac37e4a-4d4b-4d22-8195-1c1c279c8d10</id>
+      <masked>false</masked>
+      <name>output5</name>
+   </variable>
+</TestCaseEntity>

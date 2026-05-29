@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_FG.MAN.FB3145-002 - M ZOOM GP CHALLENGE _b91514</name>
+   <tag></tag>
+   <elementGuidId>e0d3f866-b678-4dda-8913-a9a86f6593fb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#PopupLov_1002_P1002_ITEM_NUMBER_dlg > div.a-PopupLOV-results.a-TMV.js-no-select > div.a-TMV-body > div.a-TMV-w-scroll > ul.a-IconList > li.a-IconList-item</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='PopupLov_1002_P1002_ITEM_NUMBER_dlg']/div[3]/div/div[3]/ul/li</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>53793618-e65f-41ed-bc68-8ec40757ce32</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>FG.MAN.FB3145-002</value>
+      <webElementGuid>12c60403-6156-4aab-81fd-5af11c2ebbf5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>a-IconList-item</value>
+      <webElementGuid>f85b7e83-726f-44b4-8d96-d68448890e24</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>option</value>
+      <webElementGuid>163af60e-d41e-4404-bf46-2e39154d4e2c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>ff388226-71a0-4743-bcab-e64ce1275efa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-selected</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>d67ec4c1-f182-4399-9c43-0b8addecb4eb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>FG.MAN.FB3145-002 - M ZOOM GP CHALLENGE PRO HC - FB3145 - 1649927-LT BN/BNRY BL-SMMT WHITE-WHITE--SP25</value>
+      <webElementGuid>c577a48e-cba8-4c39-9bec-bcbe4c60deb3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;PopupLov_1002_P1002_ITEM_NUMBER_dlg&quot;)/div[@class=&quot;a-PopupLOV-results a-TMV js-no-select&quot;]/div[@class=&quot;a-TMV-body&quot;]/div[@class=&quot;a-TMV-w-scroll&quot;]/ul[@class=&quot;a-IconList&quot;]/li[@class=&quot;a-IconList-item&quot;]</value>
+      <webElementGuid>8445f2f1-5ad6-44a1-976b-d27605ed9848</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='PopupLov_1002_P1002_ITEM_NUMBER_dlg']/div[3]/div/div[3]/ul/li</value>
+      <webElementGuid>9fbb4b87-ea80-433d-b704-fea7db6650bc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Presented in 20 rows'])[1]/following::li[1]</value>
+      <webElementGuid>b2ddf6ff-1bbc-4df0-ac3c-d67dcfb98ff0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No results found.'])[2]/following::li[1]</value>
+      <webElementGuid>5da6f356-3592-4232-9830-6c88d94aef8c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='PH.ADH.ASSY-63000 - ASSEMBLING BONDGAP REPAIR'])[1]/preceding::li[1]</value>
+      <webElementGuid>d22e302b-eabf-4ad1-9b64-f5553a93c687</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='PH.ADH.ASSY233-MW - Finished product to Box'])[1]/preceding::li[2]</value>
+      <webElementGuid>1d3fc2d1-3ad9-42d1-9336-49ed0c463ed8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='FG.MAN.FB3145-002 - M ZOOM GP CHALLENGE PRO HC - FB3145 - 1649927-LT BN/BNRY BL-SMMT WHITE-WHITE--SP25']/parent::*</value>
+      <webElementGuid>f34d5437-2c2c-4e93-879c-9dd7949f8244</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div[2]/div[3]/div/div[3]/ul/li</value>
+      <webElementGuid>aa330e25-236b-4cd0-8c7f-52260d017f9c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[(text() = 'FG.MAN.FB3145-002 - M ZOOM GP CHALLENGE PRO HC - FB3145 - 1649927-LT BN/BNRY BL-SMMT WHITE-WHITE--SP25' or . = 'FG.MAN.FB3145-002 - M ZOOM GP CHALLENGE PRO HC - FB3145 - 1649927-LT BN/BNRY BL-SMMT WHITE-WHITE--SP25')]</value>
+      <webElementGuid>06ffe103-eed1-4a14-b36d-61239ca52175</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

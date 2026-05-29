@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_WIP</name>
+   <tag></tag>
+   <elementGuidId>cf20f4e7-8069-4e11-b4bd-383912c3a370</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.card.text-center.shadow.py-4.bg-white.border-primary.text-primary</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='__layout']/div/div[2]/div/div/div/div/div[2]/div/button/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>2bad8573-e84b-4c8a-adb7-e01adaab0f4a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>card text-center shadow py-4 bg-white border-primary text-primary</value>
+      <webElementGuid>0936150c-bbba-4b7c-b328-5ecd36d21dc6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>WIP</value>
+      <webElementGuid>1eb227d0-733e-419b-975a-4c8f64c83be2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;__layout&quot;)/div[@class=&quot;bg-light&quot;]/div[@class=&quot;main min-vh-100&quot;]/div[@class=&quot;main-inner&quot;]/div[@class=&quot;container-fluid&quot;]/div[1]/div[1]/div[@class=&quot;row mx-auto align-items-stretch row-cols-1 row-cols-md-3&quot;]/div[@class=&quot;my-2 col&quot;]/button[@class=&quot;btn btn-block btn-white&quot;]/div[@class=&quot;card text-center shadow py-4 bg-white border-primary text-primary&quot;]</value>
+      <webElementGuid>d08ce923-b55c-4adc-b8cf-1e2abc66af87</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='__layout']/div/div[2]/div/div/div/div/div[2]/div/button/div</value>
+      <webElementGuid>33a40f2b-8457-4225-8ac2-73203ff367de</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='PRODUCTION APP'])[1]/following::div[3]</value>
+      <webElementGuid>54abf79d-8f4a-471d-9f81-3abbeaeb6ba2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='REGISTER UCC'])[1]/preceding::div[2]</value>
+      <webElementGuid>6eb9b491-8879-4d8b-a10b-eef475bb82a5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button/div</value>
+      <webElementGuid>09189b0f-5470-4223-a06c-e5a3a85c5dce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'WIP' or . = 'WIP')]</value>
+      <webElementGuid>e9ebb1a4-7638-4ceb-82c5-5c718c45ea12</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

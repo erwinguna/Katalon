@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_REPORT</name>
+   <tag></tag>
+   <elementGuidId>9bcbc4f3-9bb3-4d02-a364-35c4b60716ce</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.card.text-center.shadow.py-4.bg-white.border-primary.text-primary</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='__layout']/div/div[2]/div/div/div/div/div[2]/div/button/div</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>82373995-4a6e-4152-a296-f558d477693c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>card text-center shadow py-4 bg-white border-primary text-primary</value>
+      <webElementGuid>a13849de-7670-4389-9e74-a2392af87f41</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>REPORT</value>
+      <webElementGuid>e8a0c209-4e7e-4968-9c6a-ef5575d62bd1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;__layout&quot;)/div[@class=&quot;bg-light&quot;]/div[@class=&quot;main min-vh-100&quot;]/div[@class=&quot;main-inner&quot;]/div[@class=&quot;container-fluid&quot;]/div[1]/div[1]/div[@class=&quot;row mx-auto align-items-stretch row-cols-1 row-cols-md-3&quot;]/div[@class=&quot;my-2 col&quot;]/button[@class=&quot;btn btn-block btn-white&quot;]/div[@class=&quot;card text-center shadow py-4 bg-white border-primary text-primary&quot;]</value>
+      <webElementGuid>ee31dac9-6731-4572-8355-304427c833ab</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='__layout']/div/div[2]/div/div/div/div/div[2]/div/button/div</value>
+      <webElementGuid>dd6173be-f48c-4530-a25c-a564b8c210ce</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='DASHBOARD'])[1]/preceding::div[2]</value>
+      <webElementGuid>2b2437bb-2fb5-41a9-903a-adf3c56868f4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button/div</value>
+      <webElementGuid>e2a9cded-a9bf-4b87-a8d9-5137561f730a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = 'REPORT' or . = 'REPORT')]</value>
+      <webElementGuid>b59929cf-2030-4fac-a5fa-cf90dd2eb2d8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

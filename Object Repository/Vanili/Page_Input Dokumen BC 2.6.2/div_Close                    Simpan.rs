@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_Close                    Simpan</name>
+   <tag></tag>
+   <elementGuidId>2ecf10bf-0210-4fca-9ade-3ffda0feebb6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#addModalKemasanMenuKemasan > div.modal-dialog.modal-lg > div.modal-content > div.modal-footer</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='addModalKemasanMenuKemasan']/div/div/div[3]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>1ba755f1-6290-4a3d-9f30-6c8d7a1ad798</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>modal-footer</value>
+      <webElementGuid>9b26edc1-34f1-454a-8445-18194c42050a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    Close
+                    Simpan
+                </value>
+      <webElementGuid>6d09296c-26ad-41c0-831e-4ab022bb9e00</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;addModalKemasanMenuKemasan&quot;)/div[@class=&quot;modal-dialog modal-lg&quot;]/div[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-footer&quot;]</value>
+      <webElementGuid>34ab89ab-ed87-4fe3-b7b3-407262c67b24</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='addModalKemasanMenuKemasan']/div/div/div[3]</value>
+      <webElementGuid>c436336c-2e12-412d-8c53-67fbe23afb9a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Mohon isi Merek'])[1]/following::div[1]</value>
+      <webElementGuid>92136479-302d-493c-8be3-851e236cbec0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Merek'])[2]/following::div[3]</value>
+      <webElementGuid>6105291f-777c-4190-be52-dd11227840a0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div[2]/div/div/div[3]</value>
+      <webElementGuid>4c023d50-f088-443d-952a-1cb414f2877f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = '
+                    Close
+                    Simpan
+                ' or . = '
+                    Close
+                    Simpan
+                ')]</value>
+      <webElementGuid>8d19f1b5-14fb-43da-8bef-78ea4d45903e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

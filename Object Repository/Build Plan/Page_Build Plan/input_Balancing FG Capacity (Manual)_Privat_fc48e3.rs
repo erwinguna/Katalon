@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_Balancing FG Capacity (Manual)_Privat_fc48e3</name>
+   <tag></tag>
+   <elementGuidId>f8ac0ffe-6f86-48ca-a288-58592916486c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//input[@type='radio'])[5]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>3c58d19d-10f4-46de-b63b-8d5fefa1e681</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>PrivateSwitchBase-input css-j8yymo</value>
+      <webElementGuid>47788d22-c8f5-47c0-a8e1-fbe3cd77e23e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>radio</value>
+      <webElementGuid>f51e34fe-f8e7-41e3-be76-fee6c7d703ff</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>/html[1]/body[@class=&quot;__variable_1e4310 __variable_c3aa02&quot;]/div[@class=&quot;MuiDialog-root MuiModal-root css-arxvj4&quot;]/div[@class=&quot;MuiDialog-container MuiDialog-scrollPaper css-8azq84&quot;]/div[@class=&quot;MuiPaper-root MuiPaper-elevation MuiPaper-rounded MuiPaper-elevation24 MuiDialog-paper MuiDialog-paperScrollPaper MuiDialog-paperWidthSm MuiDialog-paperFullWidth css-h9t8yd&quot;]/div[@class=&quot;MuiDialogContent-root css-1nbx5hx&quot;]/form[1]/div[@class=&quot;MuiBox-root css-2flg25&quot;]/div[@class=&quot;stepper_step__tbYUa MuiBox-root css-0&quot;]/div[@class=&quot;MuiBox-root css-ofjrfz&quot;]/div[@class=&quot;MuiBox-root css-khmuj0&quot;]/div[@class=&quot;MuiBox-root css-69i1ev&quot;]/span[@class=&quot;MuiButtonBase-root MuiRadio-root MuiRadio-colorPrimary PrivateSwitchBase-root MuiRadio-root MuiRadio-colorPrimary MuiRadio-root MuiRadio-colorPrimary css-1kxiwbc&quot;]/input[@class=&quot;PrivateSwitchBase-input css-j8yymo&quot;]</value>
+      <webElementGuid>05b2dbfe-00b8-4b8e-b5cf-5c8aabd6db57</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//input[@type='radio'])[5]</value>
+      <webElementGuid>dc159f56-ac85-4554-bb64-e934621314a1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/div[2]/div/div/span/input</value>
+      <webElementGuid>8292423f-001a-4534-a99c-f39d4814ab07</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'radio']</value>
+      <webElementGuid>ae006b7c-65c7-4071-ab97-7e2dfd676085</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>SM_Prep2_scanin - 109</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>481fa00b-5ea7-4ce2-965e-e2efce8b660e</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>42a69525-24e3-4481-b27d-7692f7070824</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['86EC7962-FF6B-4FC6-9AFA-9E6D005C5005-109',	'D77EC957-6D9B-42F0-8AAE-3F8FC2F0B08C-109',	'2096C90E-1624-4CF1-AD6D-1267C999FD65-109',	'33F36637-42C4-4557-A6A7-FDFEAB127747-109',	'9ECCC642-4977-46F7-AB34-2AB3366D5F45-109',	'3C2E4F4A-C084-42B6-BB6D-4FD68D4DCCA1-109',	'A6E59666-575C-49A5-9E26-D9C534034E4C-109',	'66AFC1BD-620A-4597-9319-EA30AA4C2E61-109',	'C9C9D8BF-A73C-4ADE-932F-8EE7543F27D4-109',	'8A29473D-C564-423D-8806-0446FE1F10EB-109',	'BEB9FEFA-C976-4992-B891-2562645B9601-109',	'124615E5-2F2F-426B-99E2-42C282169317-109',	'33CE4121-0A6C-4B02-B0C5-B1A6E145894A-109',	'029C2D3F-1479-4450-B27E-D7D1AE7FEB1D-109',	'32B5D22D-BE4B-410C-A1BC-557A3246AF05-109']</defaultValue>
+      <description></description>
+      <id>42a69525-24e3-4481-b27d-7692f7070824</id>
+      <masked>false</masked>
+      <name>barcode</name>
+   </variable>
+</TestCaseEntity>

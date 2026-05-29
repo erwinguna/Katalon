@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>OutGoing_withLMR_BP</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>ec8ac130-92c0-41be-a94b-878a5e66af3e</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>be775c14-2381-4aea-86b9-be7901ac7351</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4ab7e6e3-c0f3-4d6a-8c2c-f47dc37ddd55</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['RM.CHE.1090D00000.91B\\n',	'RM.CHE.10C0E03000.CLR\\n',	'RM.CHE.10M0000000.CLR\\n',	'RM.CHE.1210000000.CLR\\n',	'RM.CHE.14I0300000.CLR\\n',	'RM.CHE.3010000000.CLR\\n',	'RM.CHE.3010100000.CLR\\n',	'RM.CHE.303030E000.CLR\\n',	'RM.CHE.303030F000.CLR\\n',	'RM.CHE.303030G000.CLR\\n',	'RM.CHE.3060100000.CLR\\n',	'RM.CHE.3070000318.CLR\\n',	'RM.CHE.307000032A.CLR\\n',	'RM.CHE.307000032B.CLR\\n',	'RM.CHE.3070000335.CLR\\n',	'RM.CHE.307000034J.CLR\\n',	'RM.CHE.30D0300000.CLR\\n',	'RM.CHE.30D0600000.CLR\\n',	'RM.CHE.30J0000000.CLR\\n',	'RM.CHE.40C0500000.CLR\\n',	'RM.CHE.40C2300000.10A\\n',	'RM.CHE.5030000000.00A\\n',	'RM.CHE.5070000000.BLU\\n',	'RM.CHE.50T0101000.65A\\n',	'RM.CHE.5130000000.65A\\n',	'RM.CHE.5160000000.54E\\n',	'RM.CHE.51A0000000.YEL\\n',	'RM.CHE.52F0200000.BLU\\n',	'RM.CHE.52F0200000.RED\\n',	'RM.CHE.53F0200000.RED\\n',	'RM.CHE.54F0200000.YEL\\n',	'RM.CHE.54F0500000.00A\\n',	'RM.CHE.54H0000000.CLR\\n',	'RM.CHE.54I0000000.CLR\\n',	'RM.CHE.7010000000.CLR\\n',	'RM.CHE.70A0100000.CLR\\n',	'RM.CHE.70B0000000.CLR\\n',	'RM.CHE.70C0000000.CLR\\n',	'RM.CHE.70D0000000.10C\\n',	'RM.CHE.70F0000000.CLR\\n',	'RM.CHE.70G0000000.CLR\\n',	'RM.CHE.70H0200000.CLR\\n',	'RM.CHE.70I0300000.CLR\\n',	'RM.CHE.70K0300000.65A\\n',	'RM.CHE.70K0500000.BLU\\n',	'RM.CHE.70P0000000.CLR\\n',	'RM.CHE.70S0000000.65A\\n',	'RM.CHE.70T0000000.10A\\n',	'RM.CHE.70T0000000.ALR\\n',	'RM.CHE.70X0000000.CLR\\n',	'RM.CHE.70Z0200000.YEL\\n',	'RM.CHE.7110000000.CLR\\n',	'RM.CHE.7120C00000.NOC\\n',	'RM.CHE.7130200000.YEL\\n',	'RM.CHE.7140100000.CLR\\n',	'RM.CHE.7150000000.CLR\\n',	'RM.CHE.7160100000.CLR\\n',	'RM.CHE.7170200000.CLR\\n',	'RM.CHE.7190000000.CLR\\n',	'RM.CHE.71C0000000.CLR\\n',	'RM.CHE.71D0000000.10C\\n',	'RM.CHE.71Q0000000.CLR\\n',	'RM.CHE.71S0000000.CLR\\n',	'RM.CHE.71S0D00000.ORG\\n',	'RM.CHE.71T0C00000.CLR\\n',	'RM.CHE.7250000000.CLR\\n',	'RM.CHE.72A0100000.CLR\\n',	'RM.CHE.72B0000000.CLR\\n',	'RM.CHE.72H0400000.CLR\\n',	'RM.CHE.7303000000.CLR\\n',	'RM.CHE.7320000000.CLR\\n',	'RM.CHE.7340000000.10A\\n',	'RM.CHE.7440100000.CLR\\n',	'RM.CHE.80G0100000.CLR\\n',	'RM.CHE.80O0000000.CLR\\n']</defaultValue>
+      <description></description>
+      <id>be775c14-2381-4aea-86b9-be7901ac7351</id>
+      <masked>false</masked>
+      <name>itemname</name>
+   </variable>
+   <variable>
+      <defaultValue>['2c336b92-838b-473e-8002-84e50873d23d',	'c1c7200a-b35f-4983-b566-3d354f7d3b74',	'ae4783d1-de8f-43e9-98b2-6f5dff4575f9',	'bd6a9e55-15ce-4d03-aa09-7efdeaf927d4',	'fe0705d0-6fd0-49c0-a663-36176427caec',	'f47944e4-404f-4539-95ee-ca95bf27fdb9',	'42b86bba-734b-4d18-b84b-7183a3633bd6',	'7d701925-377f-4892-85f8-d1dc349d6c8c',	'44834786-9468-4b8c-9e3a-37af326e575f',	'0a8e0471-5b7f-4f13-9b9b-cfdb0f91eb90',	'1c7545bf-e68e-458f-9cc4-a1b954502005',	'd624137b-6281-45e9-9245-51790d965367',	'add4cd4a-e0bf-4438-ac72-ef6e8c6b3bc5',	'a380cea9-b932-4708-b792-e31c36914cca',	'1a22d777-d72d-449e-94b4-e5bd283b1cc9',	'26c432ea-10cd-4708-b6b0-547b0a384305',	'ba51c729-8f4b-47a1-bca5-43f7956b8663',	'3dffa8e1-3e76-4d3d-81f0-cd1eb89e8742',	'bdbed70b-1b71-4c2c-a69a-f8486e5e4da2',	'32f8ef88-8a4f-47b6-b2a0-6551228aa14a',	'935076b9-3775-48e2-b3e1-f03cb878582c',	'81534425-6e08-476e-bab8-ee46bbaf81cb',	'5638cd11-88c1-49e5-9355-3b104743537a',	'6c8a45e4-a8da-4a42-ad9d-9a5558f6d7f2',	'ae5c00f9-6972-458a-9a32-27cc6332e73e',	'11b9370c-5b86-4aaf-9fcf-d296993e2774',	'5b675d88-d37d-49a2-889a-3dc1737b627f',	'aca067a8-af2f-44cd-bea4-2b6ecbd1837a',	'302c6b90-0156-4f51-8f34-124222f50043',	'0d120c31-116a-421c-8d1c-51396545575e',	'78281007-1d9b-472f-bceb-aaa7687874e4',	'19f0fcf9-4cbf-4d53-9c58-8aa3a1d9c115',	'4662eb81-01fe-4bbe-a19e-c97616b14599',	'8d50dc91-d0e4-4a43-8afa-78ca233c8076',	'b4111c98-2e78-47fa-abfb-8bbb6a61e9ca',	'a6e41077-6ea2-40f7-aa0d-7dcaa5f9667d',	'8d40cd07-2924-470e-b207-9dd7fa726b41',	'1ca5db33-8822-4190-bcb3-645baa505518',	'5569576c-167d-4d36-9532-96f542e64c27',	'a02ab91a-f7c7-4c35-84aa-e31793dae34e',	'f5c0ab6a-4424-40e4-b412-34186a9fa102',	'ac4a6aae-8b3d-401d-a4d2-9f4e17958c75',	'ea3ae40b-0323-42b8-a7c8-b67c4d81dda0',	'846d20ca-5575-4dbe-b7db-2851d86db14e',	'bca7cc8b-e9fc-4918-a930-3bf7e1c0cd09',	'589bbb1f-c243-4384-89cd-5ffb0ac8a374',	'5e2f9613-5145-4ec2-9af1-ee0649d955ac',	'492cfe87-8515-4213-b1aa-7797eb59756b',	'137088db-7580-4454-8b74-d2147a323648',	'20b175dc-d8a2-43b1-b579-c06d20944e09',	'e664dee5-66b4-4a44-91a4-774acb6c3e61',	'c288bb0a-f92f-406f-82bc-688dfd063065',	'773b82c8-2521-41b2-9bf9-d84864f2e378',	'00a0c90b-2313-41c4-94ba-c79cd3f36c93',	'6d077130-8ff2-426a-8d1a-74d69dc9e6e4',	'c84b98e4-52fc-4d82-b56c-00fc7f98fbc3',	'5607ea4a-91aa-4c5b-b642-19ae4d0506ad',	'8a0a6a7c-071e-4d8a-b0c2-4f93c5b66e37',	'0af848c2-471a-4b7f-ad0d-76ae7108ee21',	'5f4679fc-8413-4da6-b84c-2736210c9b8c',	'd28b941b-241e-42f5-b238-6de774070802',	'18efea37-9ee6-487c-abf9-4499a98a3d78',	'd2882e2f-f35f-4b67-88e0-55c1b75cb4e3',	'0914e1a7-1ea3-40bf-a850-ddd71cf1fc2e',	'979aab52-bc80-4bf6-a976-a8aed9b7bfad',	'f05a1716-1fff-4593-ac86-6c31579f75a3',	'd632dbd7-4836-42f9-a628-bd7775b4b991',	'f4a7ed85-dc42-4bbf-8ae1-41a671867a5a',	'b0494a18-f539-4bc2-a08f-34cb4ea80ced',	'1b5a5a0e-b787-4714-8242-f5c0de356c27',	'941b33af-d15e-41eb-bb9f-0ab08a9efd20',	'ad82291b-c517-4188-97ad-38c27f76cb7b',	'ef615496-62a5-4080-b87f-5ddc9632d867',	'f6373183-ec7f-4a8c-a7fb-031396f8b280',	'b32397e8-4a6a-4c25-88a4-06f44871921f']</defaultValue>
+      <description></description>
+      <id>33e36ae8-e686-4203-a2a0-3d0682b1765d</id>
+      <masked>false</masked>
+      <name>qrcode</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ScanOut_Stc</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>225a5ca3-4e42-43ee-a129-86be0bafc43d</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c435bb34-bf50-46ed-a559-55e76434e056</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['92C9F8F9-AB88-4A7B-BDE7-382DE275FF59-101\n',	'8A33395A-9864-4BF3-A245-8127AD37F692-101\n',	'CD43ED89-D7B8-4C38-8B41-E7882AE38CDF-101\n',	'211A61B2-EB82-4106-A2D2-C62DEC46ABD0-101\n',	'E0700731-9445-4535-A388-2A3FD01263BC-101\n',	'6BCBB9A8-B5C3-4436-97F0-887C1A158C0F-101\n',	'ED0FD259-654B-4ED7-B07C-D6D30E16078F-101\n',	'93F5B2DC-23F8-46F7-8A52-2182EFC0F5CA-101\n',	'A97EE6CC-2CA1-4015-8E23-696746199337-101\n',	'0206843A-65DF-4808-92C3-C07267E982F6-101\n']</defaultValue>
+      <description></description>
+      <id>c435bb34-bf50-46ed-a559-55e76434e056</id>
+      <masked>false</masked>
+      <name>qrcode</name>
+   </variable>
+</TestCaseEntity>

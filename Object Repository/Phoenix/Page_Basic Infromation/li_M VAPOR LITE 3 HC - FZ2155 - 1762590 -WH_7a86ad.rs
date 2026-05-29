@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_M VAPOR LITE 3 HC - FZ2155 - 1762590 -WH_7a86ad</name>
+   <tag></tag>
+   <elementGuidId>ac3e5c1e-f4d9-4765-80d5-5faffa68abf6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='PopupLov_1002_P1002_MODEL_dlg']/div[3]/div/div[3]/ul/li</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#PopupLov_1002_P1002_MODEL_dlg > div.a-PopupLOV-results.a-TMV.js-no-select > div.a-TMV-body > div.a-TMV-w-scroll > ul.a-IconList > li.a-IconList-item</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>69d324b8-1d00-4e27-b2aa-d9ea3c9068f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>M VAPOR LITE 3 HC - FZ2155 - 1762590 -WHITE/BLACK-MIDNIGHT NAVY-102-HO25</value>
+      <webElementGuid>7ed66759-0a13-4dd6-9c0c-36cf8c4759ae</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>a-IconList-item</value>
+      <webElementGuid>2fea5aae-0489-4d9f-bb82-8eb0b925b232</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>option</value>
+      <webElementGuid>2ebe65d9-d64b-4bc5-9246-403fa3a2c251</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>fe926043-36a0-431b-a9ef-d26ab55137f8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-selected</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>9173dd09-a24e-48b2-9602-4185e5c24b34</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>M VAPOR LITE 3 HC - FZ2155 - 1762590 -WHITE/BLACK-MIDNIGHT NAVY-102-HO25</value>
+      <webElementGuid>da392215-c9ad-46e9-aeaa-26de2a3df001</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;PopupLov_1002_P1002_MODEL_dlg&quot;)/div[@class=&quot;a-PopupLOV-results a-TMV js-no-select&quot;]/div[@class=&quot;a-TMV-body&quot;]/div[@class=&quot;a-TMV-w-scroll&quot;]/ul[@class=&quot;a-IconList&quot;]/li[@class=&quot;a-IconList-item&quot;]</value>
+      <webElementGuid>c1cbaf9e-9f58-45d3-a6c3-cafccc1c63e2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='PopupLov_1002_P1002_MODEL_dlg']/div[3]/div/div[3]/ul/li</value>
+      <webElementGuid>8b10b6b4-2e6a-4619-9d9e-3e9407ef6564</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Presented in 1 rows'])[2]/following::li[1]</value>
+      <webElementGuid>40ddbc12-5888-4e7d-a007-53a4681acbfe</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No results found.'])[4]/following::li[1]</value>
+      <webElementGuid>24ccbed6-05ef-4117-869c-732b6ad65920</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Show More'])[4]/preceding::li[1]</value>
+      <webElementGuid>e9d9f3f8-8bb2-430f-bef7-ece8a2e0ec64</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='M VAPOR LITE 3 HC - FZ2155 - 1762590 -WHITE/BLACK-MIDNIGHT NAVY-102-HO25']/parent::*</value>
+      <webElementGuid>2a7c056e-db68-4011-b9fe-84d0a4ecb0b4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[6]/div[2]/div[3]/div/div[3]/ul/li</value>
+      <webElementGuid>aed35b97-6a6c-4ee6-a156-519561f4fe2a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[(text() = 'M VAPOR LITE 3 HC - FZ2155 - 1762590 -WHITE/BLACK-MIDNIGHT NAVY-102-HO25' or . = 'M VAPOR LITE 3 HC - FZ2155 - 1762590 -WHITE/BLACK-MIDNIGHT NAVY-102-HO25')]</value>
+      <webElementGuid>27a2543d-0cf6-4732-abdd-d9e7a956b650</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

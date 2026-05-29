@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>OutGoing_withLMR_BM</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>eee37a5c-8ae4-48ee-b1c6-38b6c5ad5838</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>70496f84-6b95-433a-962e-ccb5441b2564</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4ab7e6e3-c0f3-4d6a-8c2c-f47dc37ddd55</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['RM.CHE.14I0300000.CLR\\n',	'RM.CHE.7010000000.CLR\\n',	'RM.CHE.70K0500000.BLU\\n',	'RM.CHE.70P0000000.CLR\\n',	'RM.CHE.70X0000000.CLR\\n']</defaultValue>
+      <description></description>
+      <id>70496f84-6b95-433a-962e-ccb5441b2564</id>
+      <masked>false</masked>
+      <name>itemname</name>
+   </variable>
+   <variable>
+      <defaultValue>['fe0705d0-6fd0-49c0-a663-36176427caec',	'b4111c98-2e78-47fa-abfb-8bbb6a61e9ca',	'4c6a5ff2-795a-4f4d-a5b1-7b889f0543b8',	'6fe33638-abde-4f89-bc22-0bb42177974b',	'715ff53b-a1d3-4763-8c0a-6672b7d6efa1']</defaultValue>
+      <description></description>
+      <id>9ba3933f-632a-454d-ac29-c79150984d41</id>
+      <masked>false</masked>
+      <name>qrcode</name>
+   </variable>
+</TestCaseEntity>

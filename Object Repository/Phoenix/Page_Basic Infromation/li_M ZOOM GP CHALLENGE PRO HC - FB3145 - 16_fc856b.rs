@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>li_M ZOOM GP CHALLENGE PRO HC - FB3145 - 16_fc856b</name>
+   <tag></tag>
+   <elementGuidId>72218e47-a813-41db-8d1a-df80309e1bbc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#PopupLov_1002_P1002_MODEL_dlg > div.a-PopupLOV-results.a-TMV.js-no-select > div.a-TMV-body > div.a-TMV-w-scroll > ul.a-IconList > li.a-IconList-item</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='PopupLov_1002_P1002_MODEL_dlg']/div[3]/div/div[3]/ul/li</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>li</value>
+      <webElementGuid>0a20f8c6-45bb-4e30-9446-8626db8f97b7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>data-id</name>
+      <type>Main</type>
+      <value>M ZOOM GP CHALLENGE PRO HC - FB3145 - 1649927-LT BN/BNRY BL-SMMT WHITE-WHITE--SP25</value>
+      <webElementGuid>519683bc-a607-4f13-beae-215dab6db4bd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>a-IconList-item</value>
+      <webElementGuid>0034295c-fd93-44ef-b1a8-b2970aee5923</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>option</value>
+      <webElementGuid>12285636-1200-4052-9529-cc933ff10997</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tabindex</name>
+      <type>Main</type>
+      <value>0</value>
+      <webElementGuid>996da682-0dbc-4982-9384-d5c7781448bc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-selected</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>fee268e0-645f-4139-9a27-a55f8d32d9ab</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>M ZOOM GP CHALLENGE PRO HC - FB3145 - 1649927-LT BN/BNRY BL-SMMT WHITE-WHITE--SP25</value>
+      <webElementGuid>ce653c90-2d5b-4b33-af5b-484afa43b8e7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;PopupLov_1002_P1002_MODEL_dlg&quot;)/div[@class=&quot;a-PopupLOV-results a-TMV js-no-select&quot;]/div[@class=&quot;a-TMV-body&quot;]/div[@class=&quot;a-TMV-w-scroll&quot;]/ul[@class=&quot;a-IconList&quot;]/li[@class=&quot;a-IconList-item&quot;]</value>
+      <webElementGuid>2880ea17-d2ae-45e8-8eac-09356d5353cf</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='PopupLov_1002_P1002_MODEL_dlg']/div[3]/div/div[3]/ul/li</value>
+      <webElementGuid>dfc2684d-6969-478f-8d39-3dd747582b4d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Presented in 1 rows'])[2]/following::li[1]</value>
+      <webElementGuid>c73fab96-962f-4893-9afe-0b338679b737</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='No results found.'])[3]/following::li[1]</value>
+      <webElementGuid>b3c948c3-643b-4497-b36b-2e83e2b4bbd7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Show More'])[3]/preceding::li[1]</value>
+      <webElementGuid>d84d7418-2723-406f-b90b-36f6132e31c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='M ZOOM GP CHALLENGE PRO HC - FB3145 - 1649927-LT BN/BNRY BL-SMMT WHITE-WHITE--SP25']/parent::*</value>
+      <webElementGuid>9a9f4439-a446-44e6-aa16-8d43eb131adf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/div[2]/div[3]/div/div[3]/ul/li</value>
+      <webElementGuid>a9fabd43-ff9d-4b41-9504-58883c746e4b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//li[(text() = 'M ZOOM GP CHALLENGE PRO HC - FB3145 - 1649927-LT BN/BNRY BL-SMMT WHITE-WHITE--SP25' or . = 'M ZOOM GP CHALLENGE PRO HC - FB3145 - 1649927-LT BN/BNRY BL-SMMT WHITE-WHITE--SP25')]</value>
+      <webElementGuid>adfecbeb-afc3-4739-8381-b1f4948ba8e0</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>FGWMS-divert</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>ca102ecd-6f00-4d8b-884f-3ed4840f8fa7</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>404dad77-1952-410e-93ad-7f239c196e00</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['00000912018047700674',	'00400912018047762977',	'00000912018047701329',	'00000912018047700711',	'00000912018047699633',	'00000912018047699145',	'00000912018047701640']</defaultValue>
+      <description></description>
+      <id>404dad77-1952-410e-93ad-7f239c196e00</id>
+      <masked>false</masked>
+      <name>UCC</name>
+   </variable>
+</TestCaseEntity>

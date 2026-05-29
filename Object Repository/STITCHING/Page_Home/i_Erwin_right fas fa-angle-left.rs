@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Erwin_right fas fa-angle-left</name>
+   <tag></tag>
+   <elementGuidId>b4468ec6-fbee-4bec-ac0d-e1c76e5476fc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.right.fas.fa-angle-left</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//li[@id='transaction']/a/p/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>abdea2c6-0c84-4df1-8d62-0624878b6254</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>right fas fa-angle-left</value>
+      <webElementGuid>8389fd35-b3cf-46d1-840f-a18a079bfe61</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;transaction&quot;)/a[@class=&quot;nav-link sidebar-toggle&quot;]/p[1]/i[@class=&quot;right fas fa-angle-left&quot;]</value>
+      <webElementGuid>15464379-d554-4aa2-a922-aacdd00d3414</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//li[@id='transaction']/a/p/i</value>
+      <webElementGuid>c8927130-829d-4d0c-9e4d-cb95388a71aa</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//p/i</value>
+      <webElementGuid>2e50a771-26b2-44d1-82e7-8e56d0bf797a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

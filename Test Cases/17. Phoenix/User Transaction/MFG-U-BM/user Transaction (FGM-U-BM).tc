@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>user Transaction (FGM-U-BM)</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>efd36ea5-8ca0-4c69-b0b4-0efc5fbfe2a6</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f85f8721-a70f-4688-afa6-65eb319fabeb</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['BM2601220010-A\n','BM2601210040-A\n','BM2601210044-A\n']</defaultValue>
+      <description></description>
+      <id>f85f8721-a70f-4688-afa6-65eb319fabeb</id>
+      <masked>false</masked>
+      <name>reqnumber</name>
+   </variable>
+</TestCaseEntity>

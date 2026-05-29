@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Master Labor Process Status</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>9bd41d30-d08a-4ac5-92f6-849c7ff99e18</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>a054b7f1-4139-4c4a-9ff2-981ede155b1f</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>79ff096b-4666-46e5-aebb-fbab7e0f1a8d</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['sssssssssssss1','sssssssssssss2','sssssssssssss3','sssssssssssss4','sssssssssssss5','sssssssssssss6','sssssssssssss7','sssssssssssss8','sssssssssssss9','sssssssssssss10']</defaultValue>
+      <description></description>
+      <id>a054b7f1-4139-4c4a-9ff2-981ede155b1f</id>
+      <masked>false</masked>
+      <name>value1</name>
+   </variable>
+   <variable>
+      <defaultValue>['aaaaaaaaa1','aaaaaaaaa2','aaaaaaaaa3','aaaaaaaaa4','aaaaaaaaa5','aaaaaaaaa6','aaaaaaaaa7','aaaaaaaaa8','aaaaaaaaa9','aaaaaaaa10']</defaultValue>
+      <description></description>
+      <id>79ff096b-4666-46e5-aebb-fbab7e0f1a8d</id>
+      <masked>false</masked>
+      <name>value2</name>
+   </variable>
+</TestCaseEntity>

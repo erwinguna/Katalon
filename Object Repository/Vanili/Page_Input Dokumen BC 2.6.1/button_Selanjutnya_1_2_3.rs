@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Selanjutnya_1_2_3</name>
+   <tag></tag>
+   <elementGuidId>c93ea9cb-818a-4bd6-8fad-fafb83d9f7f6</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#action_button_pengangkut</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@id='action_button_pengangkut']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>878329ee-0146-40f2-af77-5e47a9c7bb86</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>8079001a-dce0-4cc3-8fa4-f41b66da7796</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-primary</value>
+      <webElementGuid>3fc5a83d-06de-4778-b8ea-8ba2a1c8d8cd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>action_button_pengangkut</value>
+      <webElementGuid>393e014c-59bb-4e21-930c-3a4f8106bcb3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Selanjutnya 
+                
+            </value>
+      <webElementGuid>8f681302-c166-4e4e-affe-891b8892bb6d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;action_button_pengangkut&quot;)</value>
+      <webElementGuid>05546a68-c8b1-4f22-af71-ce432d49a47c</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@id='action_button_pengangkut']</value>
+      <webElementGuid>08974c45-8378-4e43-b4c9-0619741c7ae4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='container-pengangkut']/div/div[2]/button</value>
+      <webElementGuid>46554fb8-254a-4517-bc99-be16ca4ea825</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Mohon Pilih Cara Angkut'])[1]/following::button[1]</value>
+      <webElementGuid>db5e005a-0dcd-4eb2-a614-3076953d8e57</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='UDARA'])[2]/following::button[1]</value>
+      <webElementGuid>2448d58c-6610-4231-8372-fa89fd9dc161</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Sebelumnya'])[3]/preceding::button[1]</value>
+      <webElementGuid>71916495-e959-4f95-a46f-c19aee91311d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//form[3]/div/div[2]/button</value>
+      <webElementGuid>ade2b620-a57e-45ee-b0d5-aa25ee6a6d5e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and @id = 'action_button_pengangkut' and (text() = 'Selanjutnya 
+                
+            ' or . = 'Selanjutnya 
+                
+            ')]</value>
+      <webElementGuid>a009be95-41e9-4724-b832-308e25e4bb13</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

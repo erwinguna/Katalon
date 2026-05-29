@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Generate QR Code</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>64f27332-2b1b-4cce-aa2d-e4316dbbc008</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>fff98d91-1223-4aca-bc26-f354199fa60d</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>8d91895a-b6c0-466c-a421-493f1832e2ec</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['RM.CHE.6070100000.10C\\n',	'RM.CHE.10P0000000.CLR\\n',	'RM.CHE.10P0000000.CLR\\n',	'RM.CHE.6070100000.10C\\n',	'RM.CHE.10F0800000.CLR\\n']</defaultValue>
+      <description></description>
+      <id>fff98d91-1223-4aca-bc26-f354199fa60d</id>
+      <masked>false</masked>
+      <name>ponumber</name>
+   </variable>
+   <variable>
+      <defaultValue>['15',	'15',	'15',	'15',	'18']</defaultValue>
+      <description></description>
+      <id>8d91895a-b6c0-466c-a421-493f1832e2ec</id>
+      <masked>false</masked>
+      <name>qtyperpackage</name>
+   </variable>
+</TestCaseEntity>

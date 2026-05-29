@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>ScanDefectNonDRH</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>670ac75e-d0db-4cdd-9b2e-d72ebff1db6a</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>c1bf1a76-5347-4d08-ab2c-77ab3eb2c0f2</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['6450DFC6-B36E-48AB-8756-0ECF6AD8CED2-101\n',	'6A6E205E-0E2C-463E-9B6B-7F871ED3F74A-101\n',	'54F9D3A4-D007-4C50-A1DA-A535563B0394-101\n',	'1828AEAE-2516-4AD3-829E-721154264109-101\n',	'7C667D1C-1AC1-4805-B5A3-ED9326F67B28-101\n',	'45D702EF-B331-4544-9A62-026D3D1450D7-101\n',	'B49D0D22-D03F-478B-A7B3-54F823490EFC-101\n',	'FE3390A2-1D8D-4AB8-85C3-7687B8051C1F-101\n',	'8F8A4FEB-FD7B-402D-B0A5-0C2430569FE3-101\n',	'6B796A0D-D136-432F-A957-BA7F7F26EB06-101\n',	'D8F99A35-47EE-487E-ACB4-215A4674992D-101\n',	'B897CB39-E107-4C33-AF32-77467E9B1926-101\n']</defaultValue>
+      <description></description>
+      <id>c1bf1a76-5347-4d08-ab2c-77ab3eb2c0f2</id>
+      <masked>false</masked>
+      <name>qrcode</name>
+   </variable>
+</TestCaseEntity>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>user transac - Review Material - CE 2</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>6b1c86fc-c546-4e33-87e0-c8ced0a923e0</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>e7ef9d02-5d26-41ca-a429-14db0b816f53</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>f25fdfc1-fd3d-4d54-974a-e60094d86d4b</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>3b5b4bdf-4550-462e-95ff-4f06be50edad</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>930fb717-a661-4818-8a9f-4ccf8f79f8c5</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['FV6141-102','FZ2155-102','II7343-100','343938-639']</defaultValue>
+      <description></description>
+      <id>e7ef9d02-5d26-41ca-a429-14db0b816f53</id>
+      <masked>false</masked>
+      <name>style</name>
+   </variable>
+   <variable>
+      <defaultValue>['all', 'adhesive', 'upper', 'bottom']</defaultValue>
+      <description></description>
+      <id>f25fdfc1-fd3d-4d54-974a-e60094d86d4b</id>
+      <masked>false</masked>
+      <name>area</name>
+   </variable>
+   <variable>
+      <defaultValue>['Bon Merah', 'Bon Biru']</defaultValue>
+      <description></description>
+      <id>3b5b4bdf-4550-462e-95ff-4f06be50edad</id>
+      <masked>false</masked>
+      <name>request_type</name>
+   </variable>
+   <variable>
+      <defaultValue>['214215', '6040824', '109773']</defaultValue>
+      <description></description>
+      <id>930fb717-a661-4818-8a9f-4ccf8f79f8c5</id>
+      <masked>false</masked>
+      <name>nik</name>
+   </variable>
+</TestCaseEntity>

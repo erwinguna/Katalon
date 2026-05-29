@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>OutGoing_withoutLMR</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>02716a56-b1b1-416c-af47-c0620b4d70bb</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>72cbb792-ef22-4e37-9140-4281f8cefe85</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>4ab7e6e3-c0f3-4d6a-8c2c-f47dc37ddd55</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['10c5a709-cc6b-48a6-815a-3b741e4174cb',	'247450ff-2768-4468-94b6-bc6f2b179f05',	'46241874-456e-4aea-9df5-46c5e7bc6d3d',	'd7ec9f65-29d1-4105-b6ef-f0487d8d552c',	'1a9d3cc3-1776-468b-8f76-db600aed2d96',	'959b60b6-405e-4cef-8a58-aef6815e3401',	'c0df3fcb-85aa-407f-9be2-6cd4d8c7d7bf',	'f43efb73-8221-40ef-847e-55080a1800ad',	'6d4a803b-3b15-4dad-b880-62998d5e91be',	'44259a63-f94a-477e-9258-7a5e20acc8da',	'0448096a-321c-4f53-8f9b-ba356a573ef3',	'23ccd123-1bb2-437b-a30c-3b07f873341a',	'31e62617-502e-48e1-9c9a-824e99d4e42b',	'a5b42b43-cca1-42d3-9fe3-dc608cacd9f4',	'6054851a-59eb-42f9-b852-5cef8c0347ad',	'7ee68e47-a75d-48fe-adb3-4db444359815',	'4660fd0f-a277-404f-a0ec-196fad505b84',	'f437ad73-5034-4890-8505-072f5ab1a546',	'69ed9513-8dc2-4940-9eae-de8dd13e680b',	'310d32e9-45aa-4503-ad09-7979cf852b1e',	'a67a76b5-b757-49c2-a99b-470848e45274',	'b6908093-809c-4170-86f6-541ce6efe252',	'06d82560-7b7e-49d1-9940-32d4a15615aa',	'6cb55da9-2ba0-4be3-bb32-dfb72d7bcb42',	'53ebc478-b7bd-4629-b701-8d6e5c738f1d',	'768530fa-fbf9-4ea2-b59a-25e22308eb02',	'7634fab3-d206-44b5-90b1-18a46729bd2c',	'64c059c8-24f3-4e10-87b9-f61baaed5c63',	'0ff8bd1e-a1b0-45a9-8c64-9e5828138c4b',	'81d2a331-5a2c-4428-953d-b9773a7cae22',	'616f8efb-9318-4eaf-bd8c-a4114e9c4332',	'ec9e0df8-63dc-4991-80d6-f40f5bf0d5e8',	'd9a004a4-2a9d-4dfc-b4ed-d2a2daa9a39a',	'eb2890c4-1b2d-49b1-92ff-7d48cf1acd5c',	'37a75bad-6908-48e2-a18c-ed537be40818',	'7323a2ec-5548-4715-8464-934817fd3d3b',	'4a163942-4952-49ac-baab-019f17f86fe1',	'4fe1f5cc-3a3b-4a8e-91a1-3abf469100c0',	'1bcd4529-4471-4825-b2a1-a4f5e0d0432e',	'65817475-76e5-4399-8230-00b67813512b',	'd1b87fbc-15b4-46f7-84b5-368c6b325023',	'bdebfd28-f7d5-4200-b0f9-0190e854fa58',	'46972894-854c-41f0-b2e1-0f6d60e96b45',	'ba32ed8d-6fc6-47c4-bbbe-c36e8166794e',	'111d4a39-f3c1-4b28-afa9-cbe8d9267646',	'3a33dd3e-861d-4c86-95f5-a9f1a19457b4',	'da0bdcfd-0c02-49e1-b7bf-57cdee766fd0',	'e173bfab-1c7d-4764-8db3-2b28a8f144b7',	'533a742d-a270-497a-ba53-175c110c59c4',	'06656509-5a08-4f64-a716-998251a5f53f']</defaultValue>
+      <description></description>
+      <id>2390b7ef-f3ca-4eb8-ab36-45e197e11dd0</id>
+      <masked>false</masked>
+      <name>qrcode</name>
+   </variable>
+   <variable>
+      <defaultValue>['18',	'20',	'280',	'72',	'42',	'504',	'210',	'800',	'380',	'29',	'424',	'31.5',	'324',	'600',	'8',	'60',	'25',	'66',	'30',	'117',	'45',	'526',	'203',	'443.978988',	'498.021012',	'216',	'38',	'120',	'74',	'736',	'10',	'20',	'30',	'40',	'45',	'54',	'480',	'38',	'21',	'15',	'16',	'8',	'16',	'12',	'240',	'10',	'60',	'290',	'10',	'70']</defaultValue>
+      <description></description>
+      <id>72cbb792-ef22-4e37-9140-4281f8cefe85</id>
+      <masked>false</masked>
+      <name>qtyout</name>
+   </variable>
+</TestCaseEntity>

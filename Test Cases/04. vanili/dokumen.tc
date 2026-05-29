@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>dokumen</name>
+   <tag></tag>
+   <comment></comment>
+   <testCaseGuid>e84aa14f-fab6-4529-b3bc-751ab4be9b8f</testCaseGuid>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>2589521d-58c1-4a41-a853-4784c4a7df8d</variableId>
+   </variableLinks>
+   <variableLinks>
+      <testDataLinkId></testDataLinkId>
+      <type>DEFAULT</type>
+      <value></value>
+      <variableId>167685eb-2bee-48c9-912c-1a88a8cfd2f3</variableId>
+   </variableLinks>
+   <variable>
+      <defaultValue>['3002','3003','3004','3005','3006','3007','3008','3009','3010']</defaultValue>
+      <description></description>
+      <id>2589521d-58c1-4a41-a853-4784c4a7df8d</id>
+      <masked>false</masked>
+      <name>jenis</name>
+   </variable>
+   <variable>
+      <defaultValue>['TEST2','TEST3','TEST4','TEST5','TEST6','TEST7','TEST8','TEST9','TEST10']</defaultValue>
+      <description></description>
+      <id>167685eb-2bee-48c9-912c-1a88a8cfd2f3</id>
+      <masked>false</masked>
+      <name>nomor</name>
+   </variable>
+</TestCaseEntity>
